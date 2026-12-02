@@ -1,37 +1,7 @@
 {
-  "updated_at": "2026-12-01T21:15:09.653721+00:00",
+  "updated_at": "2026-12-02T03:30:11.290763+00:00",
   "channels": {
     "el_trece": [
-      {
-        "title": "Puro show",
-        "desc": "",
-        "start": 1796131800000,
-        "end": 1796139000000
-      },
-      {
-        "title": "El Zorro",
-        "desc": "",
-        "start": 1796139000000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Mediodía noticias",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796146200000
-      },
-      {
-        "title": "La cocina rebelde",
-        "desc": "",
-        "start": 1796146200000,
-        "end": 1796152500000
-      },
-      {
-        "title": "Cuestión de peso",
-        "desc": "",
-        "start": 1796152500000,
-        "end": 1796159700000
-      },
       {
         "title": "¡Ahora caigo!",
         "desc": "",
@@ -127,33 +97,33 @@
         "desc": "",
         "start": 1796246100000,
         "end": 1796252400000
+      },
+      {
+        "title": "Telenoche",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796256000000
+      },
+      {
+        "title": "Es mi sueño",
+        "desc": "",
+        "start": 1796256000000,
+        "end": 1796261400000
+      },
+      {
+        "title": "Otro día perdido",
+        "desc": "",
+        "start": 1796261400000,
+        "end": 1796267700000
+      },
+      {
+        "title": "Síntesis",
+        "desc": "",
+        "start": 1796267700000,
+        "end": 1796270400000
       }
     ],
     "america_tv": [
-      {
-        "title": "Lape Club social informativo",
-        "desc": "",
-        "start": 1796137200000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Intrusos",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796148000000
-      },
-      {
-        "title": "El diario de Mariana",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796153400000
-      },
-      {
-        "title": "Primicias YA",
-        "desc": "",
-        "start": 1796153400000,
-        "end": 1796157900000
-      },
       {
         "title": "América Noticias",
         "desc": "",
@@ -255,39 +225,39 @@
         "desc": "",
         "start": 1796244300000,
         "end": 1796248800000
+      },
+      {
+        "title": "Sálvese Quien Pueda",
+        "desc": "",
+        "start": 1796248800000,
+        "end": 1796252400000
+      },
+      {
+        "title": "LAM",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796259600000
+      },
+      {
+        "title": "BTV, Buena Televisión",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796263200000
+      },
+      {
+        "title": "Paso en América",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Polémica en El Bar",
+        "desc": "",
+        "start": 1796266800000,
+        "end": 1796270400000
       }
     ],
     "cnn_espanol": [
-      {
-        "title": "Café CNN",
-        "desc": "",
-        "start": 1796137200000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Conclusiones",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796144400000
-      },
-      {
-        "title": "México Opina",
-        "desc": "",
-        "start": 1796144400000,
-        "end": 1796148000000
-      },
-      {
-        "title": "Redacción con Nacho Girón",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796151600000
-      },
-      {
-        "title": "Redacción con Nacho Girón",
-        "desc": "",
-        "start": 1796151600000,
-        "end": 1796158800000
-      },
       {
         "title": "Deportes CNN",
         "desc": "",
@@ -431,21 +401,45 @@
         "desc": "",
         "start": 1796245200000,
         "end": 1796248800000
+      },
+      {
+        "title": "Directo USA con Juan Lopez",
+        "desc": "",
+        "start": 1796248800000,
+        "end": 1796252400000
+      },
+      {
+        "title": "Perspectivas desde Mexico",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796256000000
+      },
+      {
+        "title": "Directo USA con Juan Lopez",
+        "desc": "",
+        "start": 1796256000000,
+        "end": 1796259600000
+      },
+      {
+        "title": "CNN Negocios con Gabi Frías",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796263200000
+      },
+      {
+        "title": "Conclusiones",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Deportes CNN",
+        "desc": "",
+        "start": 1796266800000,
+        "end": 1796270400000
       }
     ],
     "cartoon_network": [
-      {
-        "title": "Canal no disponible",
-        "desc": "",
-        "start": 1796130000000,
-        "end": 1796144400000
-      },
-      {
-        "title": "Canal no disponible",
-        "desc": "",
-        "start": 1796144400000,
-        "end": 1796158800000
-      },
       {
         "title": "Canal no disponible",
         "desc": "",
@@ -487,21 +481,15 @@
         "desc": "",
         "start": 1796245200000,
         "end": 1796259600000
+      },
+      {
+        "title": "Canal no disponible",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796274000000
       }
     ],
     "cinecanal": [
-      {
-        "title": "El callejón de las almas perdidas",
-        "desc": "",
-        "start": 1796137320000,
-        "end": 1796148360000
-      },
-      {
-        "title": "La verdad sobre la inteligencia artificial",
-        "desc": "",
-        "start": 1796148360000,
-        "end": 1796154840000
-      },
       {
         "title": "En sus zapatos",
         "desc": "",
@@ -567,241 +555,193 @@
         "desc": "",
         "start": 1796241720000,
         "end": 1796250120000
+      },
+      {
+        "title": "Walk the line: Johnny & June - Pasión y locura",
+        "desc": "",
+        "start": 1796250120000,
+        "end": 1796259600000
+      },
+      {
+        "title": "En sus zapatos",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796269260000
       }
     ],
     "disney_channel": [
       {
-        "title": "Phineas y Ferb",
-        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796137200000,
-        "end": 1796139000000
-      },
-      {
-        "title": "Miraculous Las aventuras de Ladybug",
-        "desc": "",
-        "start": 1796139000000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Liv y Maddie",
-        "desc": "Las hermanas gemelas Liv (Dove Cameron) y Maddie Rooney (Shelby Wulfert) se reúnen cuando Liv regresa a su hogar en Wisconsin después de protagonizar durante cuatro años un exitoso programa de televisión musical en Hollywood. Las hermanas Rooney se dan cuenta de que sus personalidades polares opuestas ponen a prueba su vínculo gemelo inquebrantable. Mientras sus padres juegan el papel de árbitro entre Liv, una mariposa sociable, confiada y social a la que le encanta cantar, y Maddie, una estrella de baloncesto inteligente, atlética y de la escuela secundaria que opta por los altos talones, los hermanos Joey (Joey Bragg) y Parker (Tenzing Norgay Trainor) aprovechan la oportunidad para capitalizar en el caos y escapar con todo lo que puedan.",
-        "start": 1796140800000,
-        "end": 1796142600000
-      },
-      {
-        "title": "Liv y Maddie",
-        "desc": "Las hermanas gemelas Liv (Dove Cameron) y Maddie Rooney (Shelby Wulfert) se reúnen cuando Liv regresa a su hogar en Wisconsin después de protagonizar durante cuatro años un exitoso programa de televisión musical en Hollywood. Las hermanas Rooney se dan cuenta de que sus personalidades polares opuestas ponen a prueba su vínculo gemelo inquebrantable. Mientras sus padres juegan el papel de árbitro entre Liv, una mariposa sociable, confiada y social a la que le encanta cantar, y Maddie, una estrella de baloncesto inteligente, atlética y de la escuela secundaria que opta por los altos talones, los hermanos Joey (Joey Bragg) y Parker (Tenzing Norgay Trainor) aprovechan la oportunidad para capitalizar en el caos y escapar con todo lo que puedan.",
-        "start": 1796142600000,
-        "end": 1796144400000
-      },
-      {
-        "title": "Acampados",
-        "desc": "",
-        "start": 1796144400000,
-        "end": 1796146200000
-      },
-      {
-        "title": "Los Hechiceros Más Allá De Waverly Place",
-        "desc": "",
-        "start": 1796146200000,
-        "end": 1796148000000
-      },
-      {
-        "title": "Moon Girl y Devil, el dinosaurio",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796149800000
-      },
-      {
-        "title": "Kiff",
-        "desc": "",
-        "start": 1796149800000,
-        "end": 1796151600000
-      },
-      {
-        "title": "Zombies la serie re-animada",
-        "desc": "",
-        "start": 1796151600000,
-        "end": 1796153400000
-      },
-      {
-        "title": "Gravity Falls: Un Verano de Misterios",
-        "desc": "Los hermanos gemelos Dipper y Mabel Pines se encuentran en una aventura inesperada cuando pasan el verano con su tío abuelo en la misteriosa ciudad de Gravity Falls. A su llegada, el tío abuelo de Dipper y Mabel, también conocido como Grunkle Stan, solicita la ayuda de los hermanos para dirigir The Mystery Shack, una divertida trampa turística que cobra demasiado a los clientes desprevenidos. Aunque Dipper y Mabe descubren rápidamente que The Mystery Shack es un engaño, sienten que hay algo extraño en su nueva ciudad y juntos comienzan a descubrir los secretos de Gravity Falls.",
-        "start": 1796153400000,
-        "end": 1796155200000
-      },
-      {
-        "title": "Phineas y Ferb",
-        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796155200000,
-        "end": 1796157000000
-      },
-      {
-        "title": "Miraculous Las aventuras chibi de Ladybug",
-        "desc": "",
-        "start": 1796157000000,
-        "end": 1796157300000
-      },
-      {
-        "title": "Miraculous Las aventuras de Ladybug",
-        "desc": "",
-        "start": 1796157300000,
-        "end": 1796158800000
-      },
-      {
-        "title": "Los Vecinos Green",
-        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
-        "start": 1796158800000,
-        "end": 1796160600000
-      },
-      {
-        "title": "Dragon Striker estrellas del gorotama",
-        "desc": "",
-        "start": 1796160600000,
-        "end": 1796160900000
-      },
-      {
         "title": "Dragon Striker",
         "desc": "",
-        "start": 1796160900000,
-        "end": 1796162400000
+        "start": 1796160480000,
+        "end": 1796162340000
       },
       {
         "title": "Los Hechiceros Más Allá De Waverly Place",
         "desc": "",
-        "start": 1796162400000,
-        "end": 1796164200000
+        "start": 1796162340000,
+        "end": 1796164140000
       },
       {
         "title": "Mejores enemigas",
         "desc": "",
-        "start": 1796164200000,
-        "end": 1796166000000
+        "start": 1796164140000,
+        "end": 1796165820000
       },
       {
         "title": "Vampirina Una Vampirina adolescente",
         "desc": "",
-        "start": 1796166000000,
-        "end": 1796167800000
+        "start": 1796165820000,
+        "end": 1796167740000
       },
       {
         "title": "Jessie",
         "desc": "",
-        "start": 1796167800000,
-        "end": 1796169600000
+        "start": 1796167740000,
+        "end": 1796169420000
       },
       {
         "title": "Academia de brujas",
         "desc": "",
-        "start": 1796169600000,
-        "end": 1796170500000
+        "start": 1796169420000,
+        "end": 1796170320000
       },
       {
         "title": "Academia de brujas",
         "desc": "",
-        "start": 1796170500000,
+        "start": 1796170320000,
         "end": 1796171400000
       },
       {
         "title": "Hannah Montana",
         "desc": "",
         "start": 1796171400000,
-        "end": 1796173200000
+        "end": 1796173020000
       },
       {
         "title": "¡Buena suerte, Charlie!",
         "desc": "",
-        "start": 1796173200000,
-        "end": 1796175000000
+        "start": 1796173020000,
+        "end": 1796174760000
       },
       {
         "title": "Electric Bloom La mejor banda del mundo",
         "desc": "",
-        "start": 1796175000000,
-        "end": 1796176800000
+        "start": 1796174760000,
+        "end": 1796176320000
       },
       {
         "title": "Acampados",
         "desc": "",
-        "start": 1796176800000,
-        "end": 1796178600000
+        "start": 1796176320000,
+        "end": 1796178000000
       },
       {
         "title": "Vampirina Una Vampirina adolescente",
         "desc": "",
-        "start": 1796178600000,
-        "end": 1796180400000
+        "start": 1796178000000,
+        "end": 1796179800000
       },
       {
         "title": "Amphibia",
         "desc": "Anfibilandia narra las aventuras cómicas de Anne Boonchuy, de 13 años, quien después de robar una misteriosa caja de música, es transportada mágicamente al mundo de Anfibilandia, un pantano salvaje lleno de ranas parlantes. Con la ayuda de una joven rana aventurera y curiosa llamada Sprig, Anne se transformará de monstruo a héroe y descubrirá la primera amistad verdadera de su vida.",
-        "start": 1796180400000,
-        "end": 1796182200000
+        "start": 1796179800000,
+        "end": 1796181360000
       },
       {
         "title": "Phineas y Ferb",
         "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796182200000,
-        "end": 1796184000000
+        "start": 1796181360000,
+        "end": 1796182860000
       },
       {
         "title": "StuGo Campamento de verano",
         "desc": "",
-        "start": 1796184000000,
-        "end": 1796185800000
+        "start": 1796182860000,
+        "end": 1796184240000
       },
       {
         "title": "Zombies la serie re-animada",
         "desc": "",
-        "start": 1796185800000,
-        "end": 1796187600000
+        "start": 1796184240000,
+        "end": 1796185680000
       },
       {
-        "title": "Miraculous Las aventuras de Ladybug",
+        "title": "Miraculous: Las aventuras de Ladybug",
         "desc": "",
-        "start": 1796187600000,
-        "end": 1796189400000
+        "start": 1796185680000,
+        "end": 1796187060000
       },
       {
         "title": "La casa Búho",
         "desc": "",
-        "start": 1796189400000,
-        "end": 1796191200000
+        "start": 1796187060000,
+        "end": 1796188440000
       },
       {
         "title": "Los Vecinos Green",
         "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
-        "start": 1796191200000,
-        "end": 1796193000000
+        "start": 1796188440000,
+        "end": 1796189760000
       },
       {
         "title": "Los Hechiceros Más Allá De Waverly Place",
         "desc": "",
-        "start": 1796193000000,
-        "end": 1796194800000
+        "start": 1796189760000,
+        "end": 1796191200000
       },
       {
         "title": "Jessie",
         "desc": "",
-        "start": 1796194800000,
-        "end": 1796196600000
+        "start": 1796191200000,
+        "end": 1796192640000
       },
       {
         "title": "Los hechiceros de Waverly Place",
         "desc": "",
-        "start": 1796196600000,
-        "end": 1796198400000
+        "start": 1796192640000,
+        "end": 1796194080000
       },
       {
         "title": "Kiff",
         "desc": "",
-        "start": 1796198400000,
-        "end": 1796200200000
+        "start": 1796194080000,
+        "end": 1796195400000
       },
       {
         "title": "Los Vecinos Green",
         "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
-        "start": 1796200200000,
+        "start": 1796195400000,
+        "end": 1796196780000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1796196780000,
+        "end": 1796198160000
+      },
+      {
+        "title": "Las aventuras enredadas de Rapunzel",
+        "desc": "",
+        "start": 1796198160000,
+        "end": 1796199540000
+      },
+      {
+        "title": "Star vs. Las Fuerzas del Mal",
+        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
+        "start": 1796199540000,
+        "end": 1796200440000
+      },
+      {
+        "title": "Star vs. Las Fuerzas del Mal",
+        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
+        "start": 1796200440000,
+        "end": 1796201160000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1796201160000,
         "end": 1796202540000
       },
       {
@@ -853,13 +793,13 @@
         "end": 1796214600000
       },
       {
-        "title": "Miraculous Las aventuras de Ladybug",
+        "title": "Miraculous: Las aventuras de Ladybug",
         "desc": "",
         "start": 1796214600000,
         "end": 1796216400000
       },
       {
-        "title": "Miraculous Las aventuras de Ladybug",
+        "title": "Miraculous: Las aventuras de Ladybug",
         "desc": "",
         "start": 1796216400000,
         "end": 1796218200000
@@ -889,7 +829,7 @@
         "end": 1796225400000
       },
       {
-        "title": "Miraculous Las aventuras de Ladybug",
+        "title": "Miraculous: Las aventuras de Ladybug",
         "desc": "",
         "start": 1796225400000,
         "end": 1796227200000
@@ -955,7 +895,7 @@
         "end": 1796243700000
       },
       {
-        "title": "Miraculous Las aventuras de Ladybug",
+        "title": "Miraculous: Las aventuras de Ladybug",
         "desc": "",
         "start": 1796243700000,
         "end": 1796245200000
@@ -965,33 +905,99 @@
         "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
         "start": 1796245200000,
         "end": 1796247000000
+      },
+      {
+        "title": "Dragon Striker estrellas del gorotama",
+        "desc": "",
+        "start": 1796247000000,
+        "end": 1796247300000
+      },
+      {
+        "title": "Dragon Striker",
+        "desc": "",
+        "start": 1796247300000,
+        "end": 1796248800000
+      },
+      {
+        "title": "Los Hechiceros Más Allá De Waverly Place",
+        "desc": "",
+        "start": 1796248800000,
+        "end": 1796250600000
+      },
+      {
+        "title": "Hannah Montana",
+        "desc": "",
+        "start": 1796250600000,
+        "end": 1796252400000
+      },
+      {
+        "title": "Vampirina Una Vampirina adolescente",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796254200000
+      },
+      {
+        "title": "Jessie",
+        "desc": "",
+        "start": 1796254200000,
+        "end": 1796256000000
+      },
+      {
+        "title": "Coven Academy El secreto de las brujas",
+        "desc": "",
+        "start": 1796256000000,
+        "end": 1796256900000
+      },
+      {
+        "title": "Academia de brujas",
+        "desc": "",
+        "start": 1796256900000,
+        "end": 1796257800000
+      },
+      {
+        "title": "Hannah Montana",
+        "desc": "",
+        "start": 1796257800000,
+        "end": 1796259600000
+      },
+      {
+        "title": "¡Buena suerte, Charlie!",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796261400000
+      },
+      {
+        "title": "Electric Bloom La mejor banda del mundo",
+        "desc": "",
+        "start": 1796261400000,
+        "end": 1796263200000
+      },
+      {
+        "title": "Acampados",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796265000000
+      },
+      {
+        "title": "Vampirina Una Vampirina adolescente",
+        "desc": "",
+        "start": 1796265000000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Amphibia",
+        "desc": "Anfibilandia narra las aventuras cómicas de Anne Boonchuy, de 13 años, quien después de robar una misteriosa caja de música, es transportada mágicamente al mundo de Anfibilandia, un pantano salvaje lleno de ranas parlantes. Con la ayuda de una joven rana aventurera y curiosa llamada Sprig, Anne se transformará de monstruo a héroe y descubrirá la primera amistad verdadera de su vida.",
+        "start": 1796266800000,
+        "end": 1796268600000
+      },
+      {
+        "title": "Phineas y Ferb",
+        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
+        "start": 1796268600000,
+        "end": 1796270400000
       }
     ],
     "espn_1": [
-      {
-        "title": "ESPN F12",
-        "desc": "",
-        "start": 1796133600000,
-        "end": 1796140800000
-      },
-      {
-        "title": "ESPN F90",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796148000000
-      },
-      {
-        "title": "ESPN F3",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796153400000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796153400000,
-        "end": 1796158800000
-      },
       {
         "title": "ESPN F360",
         "desc": "",
@@ -1105,39 +1111,39 @@
         "desc": "El Brentford Football Club se enfrenta al Arsenal Football Club.",
         "start": 1796241600000,
         "end": 1796249700000
+      },
+      {
+        "title": "Equipo F",
+        "desc": "",
+        "start": 1796249700000,
+        "end": 1796254200000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796254200000,
+        "end": 1796259600000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796259600000,
+        "end": 1796263200000
+      },
+      {
+        "title": "ESPN F10",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796266800000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796266800000,
+        "end": 1796270400000
       }
     ],
     "espn_2": [
-      {
-        "title": "Bundesliga Highlights Show",
-        "desc": "",
-        "start": 1796137200000,
-        "end": 1796140680000
-      },
-      {
-        "title": "Manchester United vs. Brentford",
-        "desc": "El Manchester United Football Club se enfrenta al Brentford Football Club de Londres.",
-        "start": 1796140680000,
-        "end": 1796144160000
-      },
-      {
-        "title": "ESPN Compact",
-        "desc": "",
-        "start": 1796144160000,
-        "end": 1796147640000
-      },
-      {
-        "title": "Real Madrid vs. Alavés",
-        "desc": "El Real Madrid Club de Fútbol se enfrenta al Deportivo Alavés de Vitoria-Gasteiz.",
-        "start": 1796147640000,
-        "end": 1796151120000
-      },
-      {
-        "title": "Palmeiras vs. Estudiantes de La Plata",
-        "desc": "La Sociedade Esportiva Palmeiras de São Paulo se enfrenta al Club Estudiantes de La Plata.",
-        "start": 1796151120000,
-        "end": 1796154600000
-      },
       {
         "title": "Coventry City vs. Ipswich Town",
         "desc": "El Coventry City Football Club se enfrenta al Ipswich Town Football Club.",
@@ -1257,39 +1263,39 @@
         "desc": "El Chelsea Football Club se enfrenta al Crystal Palace Football Club.",
         "start": 1796239200000,
         "end": 1796246700000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796246700000,
+        "end": 1796254200000
+      },
+      {
+        "title": "NBA Esta noche",
+        "desc": "",
+        "start": 1796254200000,
+        "end": 1796256000000
+      },
+      {
+        "title": "Brentford vs. Arsenal",
+        "desc": "El Brentford Football Club se enfrenta al Arsenal Football Club.",
+        "start": 1796256000000,
+        "end": 1796263200000
+      },
+      {
+        "title": "ESPN Compact",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Real Sociedad vs. Real Madrid",
+        "desc": "Desde el estadio Anoeta ubicado en San Sebastián, País Vasco, España, se enfrentan los equipos Real Sociedad de Fútbol versus el Real Madrid Club de Fútbol.",
+        "start": 1796266800000,
+        "end": 1796270400000
       }
     ],
     "espn_3": [
-      {
-        "title": "Italian Serie A Highlights",
-        "desc": "",
-        "start": 1796137200000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Goles de la Ligue 1",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796142600000
-      },
-      {
-        "title": "Fútbol LaLiga",
-        "desc": "",
-        "start": 1796142600000,
-        "end": 1796144400000
-      },
-      {
-        "title": "Goles de la Premier League",
-        "desc": "",
-        "start": 1796144400000,
-        "end": 1796148000000
-      },
-      {
-        "title": "Fútbol Serie A",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796155200000
-      },
       {
         "title": "Fútbol Serie A",
         "desc": "",
@@ -1421,87 +1427,51 @@
         "desc": "El Liverpool Football Club se enfrenta al Sunderland Association Football Club.",
         "start": 1796239200000,
         "end": 1796246700000
+      },
+      {
+        "title": "Fútbol LaLiga",
+        "desc": "",
+        "start": 1796246700000,
+        "end": 1796248620000
+      },
+      {
+        "title": "Rugby de Francia",
+        "desc": "",
+        "start": 1796248620000,
+        "end": 1796250540000
+      },
+      {
+        "title": "ATP Tour Uncovered",
+        "desc": "",
+        "start": 1796250540000,
+        "end": 1796252400000
+      },
+      {
+        "title": "2026 Presidents Cup Official Film",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796256000000
+      },
+      {
+        "title": "Spirit of Yachting",
+        "desc": "",
+        "start": 1796256000000,
+        "end": 1796257800000
+      },
+      {
+        "title": "Hockey NHL",
+        "desc": "",
+        "start": 1796257800000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Coventry City vs. Ipswich Town",
+        "desc": "El Coventry City Football Club se enfrenta al Ipswich Town Football Club.",
+        "start": 1796266800000,
+        "end": 1796274000000
       }
     ],
     "el_gourmet": [
-      {
-        "title": "Hermana Verónica",
-        "desc": "",
-        "start": 1796137200000,
-        "end": 1796139000000
-      },
-      {
-        "title": "La Navidad con elGourmet",
-        "desc": "",
-        "start": 1796139000000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Favoritos de Paulina A.",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796142600000
-      },
-      {
-        "title": "Dulces con historia",
-        "desc": "",
-        "start": 1796142600000,
-        "end": 1796144400000
-      },
-      {
-        "title": "Simplemente Pia",
-        "desc": "",
-        "start": 1796144400000,
-        "end": 1796146200000
-      },
-      {
-        "title": "Productos españoles",
-        "desc": "",
-        "start": 1796146200000,
-        "end": 1796148000000
-      },
-      {
-        "title": "Especial Jamon Iberico",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796149800000
-      },
-      {
-        "title": "Al fuego con Sonia",
-        "desc": "",
-        "start": 1796149800000,
-        "end": 1796151600000
-      },
-      {
-        "title": "Asado gaucho",
-        "desc": "",
-        "start": 1796151600000,
-        "end": 1796153400000
-      },
-      {
-        "title": "Las Mejores Recetas de Zahie",
-        "desc": "",
-        "start": 1796153400000,
-        "end": 1796155200000
-      },
-      {
-        "title": "Carne y Papa",
-        "desc": "",
-        "start": 1796155200000,
-        "end": 1796157000000
-      },
-      {
-        "title": "Maestros del taco",
-        "desc": "",
-        "start": 1796157000000,
-        "end": 1796158800000
-      },
-      {
-        "title": "La Navidad con elGourmet",
-        "desc": "",
-        "start": 1796158800000,
-        "end": 1796160600000
-      },
       {
         "title": "La cocina de los recuerdo",
         "desc": "",
@@ -1777,27 +1747,69 @@
         "desc": "",
         "start": 1796245200000,
         "end": 1796247000000
+      },
+      {
+        "title": "La cocina de los recuerdo",
+        "desc": "",
+        "start": 1796247000000,
+        "end": 1796248800000
+      },
+      {
+        "title": "Barbacoas con Jamie",
+        "desc": "",
+        "start": 1796248800000,
+        "end": 1796252400000
+      },
+      {
+        "title": "Los imperdibles CDMX",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796254200000
+      },
+      {
+        "title": "Me voy a comer el mundo",
+        "desc": "",
+        "start": 1796254200000,
+        "end": 1796257800000
+      },
+      {
+        "title": "La ruta del chile",
+        "desc": "",
+        "start": 1796257800000,
+        "end": 1796259600000
+      },
+      {
+        "title": "Los Petersen en el norte arg",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796261400000
+      },
+      {
+        "title": "Fermentados con Sonia",
+        "desc": "",
+        "start": 1796261400000,
+        "end": 1796263200000
+      },
+      {
+        "title": "Dulces con historia",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796265000000
+      },
+      {
+        "title": "Pueblos para comerselos Méx",
+        "desc": "",
+        "start": 1796265000000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Barbacoas con Jamie",
+        "desc": "",
+        "start": 1796266800000,
+        "end": 1796270400000
       }
     ],
     "space": [
-      {
-        "title": "El Vengador Del Futuro",
-        "desc": "",
-        "start": 1796135640000,
-        "end": 1796144220000
-      },
-      {
-        "title": "Rendirse jamás",
-        "desc": "",
-        "start": 1796144220000,
-        "end": 1796152800000
-      },
-      {
-        "title": "Rendirse jamás 2 Combate final",
-        "desc": "",
-        "start": 1796152800000,
-        "end": 1796160420000
-      },
       {
         "title": "Rendirse jamás 4 La revuelta",
         "desc": "",
@@ -1869,27 +1881,21 @@
         "desc": "Nuestro vecino amigable superhéroe decide unirse a sus mejores amigos Ned (Jacob Batalon), Michelle \"MJ\" Jones (Zendaya) y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter (Tom Holland) para dejar atrás al súper heroico Spider-Man durante unas semanas se desecha rápidamente cuando acepta sin estar de acuerdo a Nick Fury (Samuel L. Jackson) para descubrir el misterio de varios ataques de criaturas elementales, ¡creando estragos en todo el continente!",
         "start": 1796241900000,
         "end": 1796252340000
+      },
+      {
+        "title": "Spider-Man: Sin Camino a Casa",
+        "desc": "Por primera vez en la historia cinematográfica de Spider-Man, se revela la identidad de nuestro amigable héroe vecino, lo que pone sus responsabilidades de superhéroe en conflicto con su vida normal y pone en riesgo a quienes más le importan. Cuando solicita la ayuda del Doctor Strange (Benedict Cumberbatch) para restaurar su secreto, el hechizo abre un agujero en su mundo, liberando a los villanos más poderosos que jamás hayan luchado contra un Hombre Araña en cualquier universo. Ahora, Peter (Tom Holland) tendrá que superar su mayor desafío hasta el momento, que no solo alterará para siempre su propio futuro, si no el futuro del Multiverso.",
+        "start": 1796252340000,
+        "end": 1796263200000
+      },
+      {
+        "title": "Venom 2: Carnage liberado",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796269260000
       }
     ],
     "star_channel": [
-      {
-        "title": "Alerta roja",
-        "desc": "",
-        "start": 1796130300000,
-        "end": 1796139780000
-      },
-      {
-        "title": "Un buen año",
-        "desc": "",
-        "start": 1796139780000,
-        "end": 1796148600000
-      },
-      {
-        "title": "Animales Corporativos",
-        "desc": "",
-        "start": 1796148600000,
-        "end": 1796154780000
-      },
       {
         "title": "La aldea",
         "desc": "",
@@ -1945,7 +1951,7 @@
         "end": 1796198400000
       },
       {
-        "title": "Henry & Klauss maestros de la magia",
+        "title": "Henry & Klauss Maestros de la magia",
         "desc": "",
         "start": 1796198400000,
         "end": 1796205600000
@@ -1991,33 +1997,33 @@
         "desc": "",
         "start": 1796245680000,
         "end": 1796255760000
+      },
+      {
+        "title": "Los Simpson",
+        "desc": "",
+        "start": 1796255760000,
+        "end": 1796257620000
+      },
+      {
+        "title": "Los Simpson",
+        "desc": "",
+        "start": 1796257620000,
+        "end": 1796259600000
+      },
+      {
+        "title": "Boda Sangrienta",
+        "desc": "Sigue a una joven novia, Grace (Samara Weaving), mientras se une a la familia rica y excéntrica de su nuevo esposo, Alex Le Domas (Mark O'Brien), en una larga tradición que se convierte en un juego letal con todos luchando por su supervivencia.",
+        "start": 1796259600000,
+        "end": 1796266680000
+      },
+      {
+        "title": "Crimen a contrarreloj",
+        "desc": "",
+        "start": 1796266680000,
+        "end": 1796274180000
       }
     ],
     "tnt": [
-      {
-        "title": "Batman eternamente",
-        "desc": "",
-        "start": 1796133840000,
-        "end": 1796141640000
-      },
-      {
-        "title": "Los Pingüinos de Madagascar",
-        "desc": "Skipper, kowalski, Rico y Cabo – son una fuerza de ataque de élite (y adorable) con habilidades de comando de primer nivel y una sede de clase mundial en el zoológico de Central Park en Nueva York. ¡Lo único que encuentran más desafiante que llevar a cabo divertidas misiones secretas es soportar a su desagradable vecino lémur, el Rey Julien!",
-        "start": 1796141640000,
-        "end": 1796147340000
-      },
-      {
-        "title": "Madagascar 2",
-        "desc": "",
-        "start": 1796147340000,
-        "end": 1796152740000
-      },
-      {
-        "title": "Madagascar 3 Los fugitivos",
-        "desc": "",
-        "start": 1796152740000,
-        "end": 1796158500000
-      },
       {
         "title": "Geo-Tormenta",
         "desc": "",
@@ -2031,7 +2037,7 @@
         "end": 1796173200000
       },
       {
-        "title": "S.W.A.T: Unidad especial",
+        "title": "S.W.A.T. Unidad especial",
         "desc": "",
         "start": 1796173200000,
         "end": 1796180820000
@@ -2085,7 +2091,7 @@
         "end": 1796227920000
       },
       {
-        "title": "S.W.A.T: Unidad especial",
+        "title": "S.W.A.T. Unidad especial",
         "desc": "",
         "start": 1796227920000,
         "end": 1796235300000
@@ -2095,45 +2101,27 @@
         "desc": "",
         "start": 1796235300000,
         "end": 1796247360000
+      },
+      {
+        "title": "¿Conoces a Joe Black?",
+        "desc": "",
+        "start": 1796247360000,
+        "end": 1796259600000
+      },
+      {
+        "title": "Liga de la Justicia",
+        "desc": "Superman, Batman, la mujer maravilla entre otros súper héroes que unen sus fuerzas para combatir las mayores amenazas.",
+        "start": 1796259600000,
+        "end": 1796267340000
+      },
+      {
+        "title": "Venganza despiadada",
+        "desc": "",
+        "start": 1796267340000,
+        "end": 1796274000000
       }
     ],
     "telefe": [
-      {
-        "title": "Ariel en su salsa",
-        "desc": "",
-        "start": 1796136300000,
-        "end": 1796139000000
-      },
-      {
-        "title": "Ariel en su salsa",
-        "desc": "",
-        "start": 1796139000000,
-        "end": 1796140800000
-      },
-      {
-        "title": "El noticiero de la gente",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796146200000
-      },
-      {
-        "title": "Cortá Por Lozano",
-        "desc": "",
-        "start": 1796146200000,
-        "end": 1796154300000
-      },
-      {
-        "title": "Bahar, ¿estás lista para despertar?",
-        "desc": "",
-        "start": 1796154300000,
-        "end": 1796156100000
-      },
-      {
-        "title": "Doctor Milagro",
-        "desc": "",
-        "start": 1796156100000,
-        "end": 1796157900000
-      },
       {
         "title": "Historias de corazón",
         "desc": "",
@@ -2259,27 +2247,39 @@
         "desc": "",
         "start": 1796244300000,
         "end": 1796252400000
+      },
+      {
+        "title": "Telefe Noticias",
+        "desc": "",
+        "start": 1796252400000,
+        "end": 1796257800000
+      },
+      {
+        "title": "Popstars",
+        "desc": "",
+        "start": 1796257800000,
+        "end": 1796260500000
+      },
+      {
+        "title": "MasterChef Celebrity",
+        "desc": "",
+        "start": 1796260500000,
+        "end": 1796265900000
+      },
+      {
+        "title": "Staff",
+        "desc": "",
+        "start": 1796265900000,
+        "end": 1796267700000
+      },
+      {
+        "title": "Staff",
+        "desc": "",
+        "start": 1796267700000,
+        "end": 1796269500000
       }
     ],
     "tv_publica": [
-      {
-        "title": "Canal Siete Noticias",
-        "desc": "",
-        "start": 1796137200000,
-        "end": 1796142600000
-      },
-      {
-        "title": "Mediodía bien arriba",
-        "desc": "",
-        "start": 1796142600000,
-        "end": 1796148000000
-      },
-      {
-        "title": "Estamos en una",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796155200000
-      },
       {
         "title": "Iluminadas",
         "desc": "",
@@ -2375,27 +2375,63 @@
         "desc": "",
         "start": 1796241600000,
         "end": 1796248800000
+      },
+      {
+        "title": "Canal Siete Noticias",
+        "desc": "",
+        "start": 1796248800000,
+        "end": 1796254200000
+      },
+      {
+        "title": "La noche es nuestra",
+        "desc": "",
+        "start": 1796254200000,
+        "end": 1796256900000
+      },
+      {
+        "title": "Sorteo Quini 6",
+        "desc": "",
+        "start": 1796256900000,
+        "end": 1796257800000
+      },
+      {
+        "title": "La noche es nuestra",
+        "desc": "",
+        "start": 1796257800000,
+        "end": 1796259600000
+      },
+      {
+        "title": "Loto 5",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796260200000
+      },
+      {
+        "title": "Se siente Argentina",
+        "desc": "",
+        "start": 1796260200000,
+        "end": 1796263200000
+      },
+      {
+        "title": "Hay música siempre",
+        "desc": "",
+        "start": 1796263200000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Canal Siete Noticias",
+        "desc": "",
+        "start": 1796266800000,
+        "end": 1796268600000
+      },
+      {
+        "title": "Fuera del aire",
+        "desc": "",
+        "start": 1796268600000,
+        "end": 1796291100000
       }
     ],
     "tyc_sports": [
-      {
-        "title": "Estudio Fútbol",
-        "desc": "",
-        "start": 1796133600000,
-        "end": 1796140800000
-      },
-      {
-        "title": "Dale al medio",
-        "desc": "",
-        "start": 1796140800000,
-        "end": 1796148000000
-      },
-      {
-        "title": "Líbero",
-        "desc": "",
-        "start": 1796148000000,
-        "end": 1796155200000
-      },
       {
         "title": "Sportia",
         "desc": "",
@@ -2509,57 +2545,27 @@
         "desc": "",
         "start": 1796245200000,
         "end": 1796250600000
+      },
+      {
+        "title": "Boca Juniors vs. Platense",
+        "desc": "",
+        "start": 1796250600000,
+        "end": 1796259600000
+      },
+      {
+        "title": "La noche de TyC Sports",
+        "desc": "",
+        "start": 1796259600000,
+        "end": 1796266800000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796266800000,
+        "end": 1796270400000
       }
     ],
     "tnt_sports_1": [
-      {
-        "title": "Lo Mejor de la Fecha",
-        "desc": "Resumen de los partidos de la Liga Profesional",
-        "start": 1796007600000,
-        "end": 1796032800000
-      },
-      {
-        "title": "TNT Sports Noticias",
-        "desc": "Toda la actualidad del fútbol argentino",
-        "start": 1796032800000,
-        "end": 1796043600000
-      },
-      {
-        "title": "Pelota Parada",
-        "desc": "Información al instante de todos los clubes",
-        "start": 1796043600000,
-        "end": 1796054400000
-      },
-      {
-        "title": "Halcones y Palomas",
-        "desc": "Debate y análisis de la fecha",
-        "start": 1796054400000,
-        "end": 1796065200000
-      },
-      {
-        "title": "TNT Data Sports",
-        "desc": "Estadísticas, números y previa de los encuentros",
-        "start": 1796065200000,
-        "end": 1796076000000
-      },
-      {
-        "title": "TNT Sports Mundial",
-        "desc": "Actualidad internacional y análisis",
-        "start": 1796076000000,
-        "end": 1796085000000
-      },
-      {
-        "title": "Fútbol en Vivo / Liga Profesional",
-        "desc": "Transmisión en vivo y seguimiento de los partidos",
-        "start": 1796085000000,
-        "end": 1796092200000
-      },
-      {
-        "title": "Todos Somos Técnicos",
-        "desc": "Análisis táctico y las polémicas de la jornada",
-        "start": 1796092200000,
-        "end": 1796094000000
-      },
       {
         "title": "Lo Mejor de la Fecha",
         "desc": "Resumen de los partidos de la Liga Profesional",
@@ -2655,63 +2661,57 @@
         "desc": "Análisis táctico y las polémicas de la jornada",
         "start": 1796265000000,
         "end": 1796266800000
+      },
+      {
+        "title": "Lo Mejor de la Fecha",
+        "desc": "Resumen de los partidos de la Liga Profesional",
+        "start": 1796266800000,
+        "end": 1796292000000
+      },
+      {
+        "title": "TNT Sports Noticias",
+        "desc": "Toda la actualidad del fútbol argentino",
+        "start": 1796292000000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Pelota Parada",
+        "desc": "Información al instante de todos los clubes",
+        "start": 1796302800000,
+        "end": 1796313600000
+      },
+      {
+        "title": "Halcones y Palomas",
+        "desc": "Debate y análisis de la fecha",
+        "start": 1796313600000,
+        "end": 1796324400000
+      },
+      {
+        "title": "TNT Data Sports",
+        "desc": "Estadísticas, números y previa de los encuentros",
+        "start": 1796324400000,
+        "end": 1796335200000
+      },
+      {
+        "title": "TNT Sports Mundial",
+        "desc": "Actualidad internacional y análisis",
+        "start": 1796335200000,
+        "end": 1796344200000
+      },
+      {
+        "title": "Fútbol en Vivo / Liga Profesional",
+        "desc": "Transmisión en vivo y seguimiento de los partidos",
+        "start": 1796344200000,
+        "end": 1796351400000
+      },
+      {
+        "title": "Todos Somos Técnicos",
+        "desc": "Análisis táctico y las polémicas de la jornada",
+        "start": 1796351400000,
+        "end": 1796353200000
       }
     ],
     "espn_premium_1": [
-      {
-        "title": "Repeticiones y Resúmenes",
-        "desc": "Lo mejor de la Liga Profesional de Fútbol",
-        "start": 1796007600000,
-        "end": 1796032800000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "Noticias del deporte y fútbol local",
-        "start": 1796032800000,
-        "end": 1796050800000
-      },
-      {
-        "title": "ESPN F12",
-        "desc": "Conducción de Mariano Closs y debate del mediodía",
-        "start": 1796050800000,
-        "end": 1796058000000
-      },
-      {
-        "title": "ESPN F90",
-        "desc": "Sebastián Vignolo y el análisis de la jornada",
-        "start": 1796058000000,
-        "end": 1796065200000
-      },
-      {
-        "title": "ESPN F360",
-        "desc": "Actualidad deportiva con Gustavo López",
-        "start": 1796065200000,
-        "end": 1796074200000
-      },
-      {
-        "title": "ESPN FShow",
-        "desc": "Información y debate de la tarde",
-        "start": 1796074200000,
-        "end": 1796081400000
-      },
-      {
-        "title": "Equipo F",
-        "desc": "El debate del fútbol con las principales figuras",
-        "start": 1796081400000,
-        "end": 1796085000000
-      },
-      {
-        "title": "Fútbol 1 en ESPN Premium",
-        "desc": "Transmisión en vivo de la Liga Profesional",
-        "start": 1796085000000,
-        "end": 1796092200000
-      },
-      {
-        "title": "SportsCenter Noche",
-        "desc": "Goles, jugadas y testimonios de los protagonistas",
-        "start": 1796092200000,
-        "end": 1796094000000
-      },
       {
         "title": "Repeticiones y Resúmenes",
         "desc": "Lo mejor de la Liga Profesional de Fútbol",
@@ -2819,45 +2819,63 @@
         "desc": "Goles, jugadas y testimonios de los protagonistas",
         "start": 1796265000000,
         "end": 1796266800000
+      },
+      {
+        "title": "Repeticiones y Resúmenes",
+        "desc": "Lo mejor de la Liga Profesional de Fútbol",
+        "start": 1796266800000,
+        "end": 1796292000000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "Noticias del deporte y fútbol local",
+        "start": 1796292000000,
+        "end": 1796310000000
+      },
+      {
+        "title": "ESPN F12",
+        "desc": "Conducción de Mariano Closs y debate del mediodía",
+        "start": 1796310000000,
+        "end": 1796317200000
+      },
+      {
+        "title": "ESPN F90",
+        "desc": "Sebastián Vignolo y el análisis de la jornada",
+        "start": 1796317200000,
+        "end": 1796324400000
+      },
+      {
+        "title": "ESPN F360",
+        "desc": "Actualidad deportiva con Gustavo López",
+        "start": 1796324400000,
+        "end": 1796333400000
+      },
+      {
+        "title": "ESPN FShow",
+        "desc": "Información y debate de la tarde",
+        "start": 1796333400000,
+        "end": 1796340600000
+      },
+      {
+        "title": "Equipo F",
+        "desc": "El debate del fútbol con las principales figuras",
+        "start": 1796340600000,
+        "end": 1796344200000
+      },
+      {
+        "title": "Fútbol 1 en ESPN Premium",
+        "desc": "Transmisión en vivo de la Liga Profesional",
+        "start": 1796344200000,
+        "end": 1796351400000
+      },
+      {
+        "title": "SportsCenter Noche",
+        "desc": "Goles, jugadas y testimonios de los protagonistas",
+        "start": 1796351400000,
+        "end": 1796353200000
       }
     ],
     "golf_channel": [
-      {
-        "title": "Golf de Noche",
-        "desc": "Lo mejor de los torneos de golf del mundo",
-        "start": 1796007600000,
-        "end": 1796032800000
-      },
-      {
-        "title": "Golf Central",
-        "desc": "Noticias y cobertura de las principales giras",
-        "start": 1796032800000,
-        "end": 1796047200000
-      },
-      {
-        "title": "PGA Tour: Cobertura en Vivo",
-        "desc": "Transmisión en directo del PGA Tour",
-        "start": 1796047200000,
-        "end": 1796061600000
-      },
-      {
-        "title": "European Tour & Majors",
-        "desc": "Torneo en vivo y seguimiento de hoyos",
-        "start": 1796061600000,
-        "end": 1796076000000
-      },
-      {
-        "title": "Highlights & Análisis del Día",
-        "desc": "Resumen de la jornada y mejores golpes",
-        "start": 1796076000000,
-        "end": 1796086800000
-      },
-      {
-        "title": "Golf Central Noche",
-        "desc": "Entrevistas, tablas y análisis en profundidad",
-        "start": 1796086800000,
-        "end": 1796094000000
-      },
       {
         "title": "Golf de Noche",
         "desc": "Lo mejor de los torneos de golf del mundo",
@@ -2929,45 +2947,45 @@
         "desc": "Entrevistas, tablas y análisis en profundidad",
         "start": 1796259600000,
         "end": 1796266800000
+      },
+      {
+        "title": "Golf de Noche",
+        "desc": "Lo mejor de los torneos de golf del mundo",
+        "start": 1796266800000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Golf Central",
+        "desc": "Noticias y cobertura de las principales giras",
+        "start": 1796292000000,
+        "end": 1796306400000
+      },
+      {
+        "title": "PGA Tour: Cobertura en Vivo",
+        "desc": "Transmisión en directo del PGA Tour",
+        "start": 1796306400000,
+        "end": 1796320800000
+      },
+      {
+        "title": "European Tour & Majors",
+        "desc": "Torneo en vivo y seguimiento de hoyos",
+        "start": 1796320800000,
+        "end": 1796335200000
+      },
+      {
+        "title": "Highlights & Análisis del Día",
+        "desc": "Resumen de la jornada y mejores golpes",
+        "start": 1796335200000,
+        "end": 1796346000000
+      },
+      {
+        "title": "Golf Central Noche",
+        "desc": "Entrevistas, tablas y análisis en profundidad",
+        "start": 1796346000000,
+        "end": 1796353200000
       }
     ],
     "fox_sports_1": [
-      {
-        "title": "FOX Sports Resumen",
-        "desc": "Lo mejor del deporte y competiciones",
-        "start": 1796007600000,
-        "end": 1796036400000
-      },
-      {
-        "title": "FOX Sports Radio",
-        "desc": "Noticias y debate deportivo",
-        "start": 1796036400000,
-        "end": 1796050800000
-      },
-      {
-        "title": "La Vuelta",
-        "desc": "Actualidad del automovilismo y fútbol",
-        "start": 1796050800000,
-        "end": 1796061600000
-      },
-      {
-        "title": "FOX Sports Noticias",
-        "desc": "Actualidad de los clubes y Copa Libertadores",
-        "start": 1796061600000,
-        "end": 1796072400000
-      },
-      {
-        "title": "La Jugada Perfecta",
-        "desc": "Análisis previo a las transmisiones",
-        "start": 1796072400000,
-        "end": 1796083200000
-      },
-      {
-        "title": "Fútbol & Deportes en Vivo",
-        "desc": "Transmisión de eventos en directo",
-        "start": 1796083200000,
-        "end": 1796094000000
-      },
       {
         "title": "FOX Sports Resumen",
         "desc": "Lo mejor del deporte y competiciones",
@@ -3039,60 +3057,48 @@
         "desc": "Transmisión de eventos en directo",
         "start": 1796256000000,
         "end": 1796266800000
+      },
+      {
+        "title": "FOX Sports Resumen",
+        "desc": "Lo mejor del deporte y competiciones",
+        "start": 1796266800000,
+        "end": 1796295600000
+      },
+      {
+        "title": "FOX Sports Radio",
+        "desc": "Noticias y debate deportivo",
+        "start": 1796295600000,
+        "end": 1796310000000
+      },
+      {
+        "title": "La Vuelta",
+        "desc": "Actualidad del automovilismo y fútbol",
+        "start": 1796310000000,
+        "end": 1796320800000
+      },
+      {
+        "title": "FOX Sports Noticias",
+        "desc": "Actualidad de los clubes y Copa Libertadores",
+        "start": 1796320800000,
+        "end": 1796331600000
+      },
+      {
+        "title": "La Jugada Perfecta",
+        "desc": "Análisis previo a las transmisiones",
+        "start": 1796331600000,
+        "end": 1796342400000
+      },
+      {
+        "title": "Fútbol & Deportes en Vivo",
+        "desc": "Transmisión de eventos en directo",
+        "start": 1796342400000,
+        "end": 1796353200000
       }
     ],
     "tn": [
       {
         "title": "Replay Noticias",
         "desc": "Resumen de las noticias de la madrugada",
-        "start": 1796007600000,
-        "end": 1796029200000
-      },
-      {
-        "title": "TN Tempraneros",
-        "desc": "El arranque del día con las primeras noticias",
-        "start": 1796029200000,
-        "end": 1796043600000
-      },
-      {
-        "title": "TN Mañanas",
-        "desc": "Información en vivo y móviles en la calle",
-        "start": 1796043600000,
-        "end": 1796054400000
-      },
-      {
-        "title": "Nuestra Tarde",
-        "desc": "El noticiero de la tarde con todo el panorama",
-        "start": 1796054400000,
-        "end": 1796065200000
-      },
-      {
-        "title": "Está Pasando",
-        "desc": "Actualidad política, económica y social",
-        "start": 1796065200000,
-        "end": 1796072400000
-      },
-      {
-        "title": "TN Central",
-        "desc": "El noticiero central con el análisis del día",
-        "start": 1796072400000,
-        "end": 1796079600000
-      },
-      {
-        "title": "Sólo una Vuelta Más",
-        "desc": "Debate político y económico",
-        "start": 1796079600000,
-        "end": 1796086800000
-      },
-      {
-        "title": "A Dos Voces / Desde el Llano",
-        "desc": "Entrevistas en profundidad y opinión",
-        "start": 1796086800000,
-        "end": 1796094000000
-      },
-      {
-        "title": "Replay Noticias",
-        "desc": "Resumen de las noticias de la madrugada",
         "start": 1796094000000,
         "end": 1796115600000
       },
@@ -3185,60 +3191,60 @@
         "desc": "Entrevistas en profundidad y opinión",
         "start": 1796259600000,
         "end": 1796266800000
+      },
+      {
+        "title": "Replay Noticias",
+        "desc": "Resumen de las noticias de la madrugada",
+        "start": 1796266800000,
+        "end": 1796288400000
+      },
+      {
+        "title": "TN Tempraneros",
+        "desc": "El arranque del día con las primeras noticias",
+        "start": 1796288400000,
+        "end": 1796302800000
+      },
+      {
+        "title": "TN Mañanas",
+        "desc": "Información en vivo y móviles en la calle",
+        "start": 1796302800000,
+        "end": 1796313600000
+      },
+      {
+        "title": "Nuestra Tarde",
+        "desc": "El noticiero de la tarde con todo el panorama",
+        "start": 1796313600000,
+        "end": 1796324400000
+      },
+      {
+        "title": "Está Pasando",
+        "desc": "Actualidad política, económica y social",
+        "start": 1796324400000,
+        "end": 1796331600000
+      },
+      {
+        "title": "TN Central",
+        "desc": "El noticiero central con el análisis del día",
+        "start": 1796331600000,
+        "end": 1796338800000
+      },
+      {
+        "title": "Sólo una Vuelta Más",
+        "desc": "Debate político y económico",
+        "start": 1796338800000,
+        "end": 1796346000000
+      },
+      {
+        "title": "A Dos Voces / Desde el Llano",
+        "desc": "Entrevistas en profundidad y opinión",
+        "start": 1796346000000,
+        "end": 1796353200000
       }
     ],
     "ln_mas": [
       {
         "title": "Resumen LN+",
         "desc": "Las noticias destacadas de la jornada",
-        "start": 1796007600000,
-        "end": 1796029200000
-      },
-      {
-        "title": "Buen Día Nación",
-        "desc": "Primeras noticias y estado de los servicios",
-        "start": 1796029200000,
-        "end": 1796043600000
-      },
-      {
-        "title": "8 AM / Nación Central",
-        "desc": "Información económica y actualidad",
-        "start": 1796043600000,
-        "end": 1796054400000
-      },
-      {
-        "title": "El Noticiero",
-        "desc": "Información con el equipo de LN+",
-        "start": 1796054400000,
-        "end": 1796065200000
-      },
-      {
-        "title": "Crónicas de la Tarde",
-        "desc": "Seguimiento de la agenda nacional",
-        "start": 1796065200000,
-        "end": 1796072400000
-      },
-      {
-        "title": "Hora 18",
-        "desc": "Panorama político y económico",
-        "start": 1796072400000,
-        "end": 1796079600000
-      },
-      {
-        "title": "Más Realidad",
-        "desc": "Análisis de fondo y debate editorial",
-        "start": 1796079600000,
-        "end": 1796086800000
-      },
-      {
-        "title": "Odisea Argentina / La Cornisa",
-        "desc": "Investigaciones e informes especiales",
-        "start": 1796086800000,
-        "end": 1796094000000
-      },
-      {
-        "title": "Resumen LN+",
-        "desc": "Las noticias destacadas de la jornada",
         "start": 1796094000000,
         "end": 1796115600000
       },
@@ -3331,51 +3337,57 @@
         "desc": "Investigaciones e informes especiales",
         "start": 1796259600000,
         "end": 1796266800000
+      },
+      {
+        "title": "Resumen LN+",
+        "desc": "Las noticias destacadas de la jornada",
+        "start": 1796266800000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Buen Día Nación",
+        "desc": "Primeras noticias y estado de los servicios",
+        "start": 1796288400000,
+        "end": 1796302800000
+      },
+      {
+        "title": "8 AM / Nación Central",
+        "desc": "Información económica y actualidad",
+        "start": 1796302800000,
+        "end": 1796313600000
+      },
+      {
+        "title": "El Noticiero",
+        "desc": "Información con el equipo de LN+",
+        "start": 1796313600000,
+        "end": 1796324400000
+      },
+      {
+        "title": "Crónicas de la Tarde",
+        "desc": "Seguimiento de la agenda nacional",
+        "start": 1796324400000,
+        "end": 1796331600000
+      },
+      {
+        "title": "Hora 18",
+        "desc": "Panorama político y económico",
+        "start": 1796331600000,
+        "end": 1796338800000
+      },
+      {
+        "title": "Más Realidad",
+        "desc": "Análisis de fondo y debate editorial",
+        "start": 1796338800000,
+        "end": 1796346000000
+      },
+      {
+        "title": "Odisea Argentina / La Cornisa",
+        "desc": "Investigaciones e informes especiales",
+        "start": 1796346000000,
+        "end": 1796353200000
       }
     ],
     "c5n": [
-      {
-        "title": "Resumen C5N",
-        "desc": "Noticias de la noche y madrugada",
-        "start": 1796007600000,
-        "end": 1796029200000
-      },
-      {
-        "title": "Mañanas Argentinas",
-        "desc": "El inicio del día con las noticias más relevantes",
-        "start": 1796029200000,
-        "end": 1796043600000
-      },
-      {
-        "title": "Nos Vemos",
-        "desc": "Información en vivo y actualidad social",
-        "start": 1796043600000,
-        "end": 1796054400000
-      },
-      {
-        "title": "El Diario",
-        "desc": "Noticias, economía y política",
-        "start": 1796054400000,
-        "end": 1796068800000
-      },
-      {
-        "title": "Minuto Uno",
-        "desc": "Análisis y debate con Gustavo Sylvestre",
-        "start": 1796068800000,
-        "end": 1796079600000
-      },
-      {
-        "title": "Duro de Domar",
-        "desc": "Debate de actualidad e invitados especiales",
-        "start": 1796079600000,
-        "end": 1796086800000
-      },
-      {
-        "title": "Desiguales / Sobredosis de TV",
-        "desc": "Informes y análisis político",
-        "start": 1796086800000,
-        "end": 1796094000000
-      },
       {
         "title": "Resumen C5N",
         "desc": "Noticias de la noche y madrugada",
@@ -3459,45 +3471,51 @@
         "desc": "Informes y análisis político",
         "start": 1796259600000,
         "end": 1796266800000
+      },
+      {
+        "title": "Resumen C5N",
+        "desc": "Noticias de la noche y madrugada",
+        "start": 1796266800000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Mañanas Argentinas",
+        "desc": "El inicio del día con las noticias más relevantes",
+        "start": 1796288400000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Nos Vemos",
+        "desc": "Información en vivo y actualidad social",
+        "start": 1796302800000,
+        "end": 1796313600000
+      },
+      {
+        "title": "El Diario",
+        "desc": "Noticias, economía y política",
+        "start": 1796313600000,
+        "end": 1796328000000
+      },
+      {
+        "title": "Minuto Uno",
+        "desc": "Análisis y debate con Gustavo Sylvestre",
+        "start": 1796328000000,
+        "end": 1796338800000
+      },
+      {
+        "title": "Duro de Domar",
+        "desc": "Debate de actualidad e invitados especiales",
+        "start": 1796338800000,
+        "end": 1796346000000
+      },
+      {
+        "title": "Desiguales / Sobredosis de TV",
+        "desc": "Informes y análisis político",
+        "start": 1796346000000,
+        "end": 1796353200000
       }
     ],
     "cronica_hd": [
-      {
-        "title": "Crónica de Madrugada",
-        "desc": "Noticias al instante",
-        "start": 1796007600000,
-        "end": 1796029200000
-      },
-      {
-        "title": "Es Muy Temprano",
-        "desc": "Móviles en vivo y transporte",
-        "start": 1796029200000,
-        "end": 1796043600000
-      },
-      {
-        "title": "Tiempo Real",
-        "desc": "Casos policiales y reclamos sociales",
-        "start": 1796043600000,
-        "end": 1796054400000
-      },
-      {
-        "title": "Santo Día",
-        "desc": "Información con el estilo característico de Crónica",
-        "start": 1796054400000,
-        "end": 1796068800000
-      },
-      {
-        "title": "El Noticiero de Crónica",
-        "desc": "Toda la verdad al instante",
-        "start": 1796068800000,
-        "end": 1796083200000
-      },
-      {
-        "title": "Crónica Central",
-        "desc": "Debate de noche y casos resonantes",
-        "start": 1796083200000,
-        "end": 1796094000000
-      },
       {
         "title": "Crónica de Madrugada",
         "desc": "Noticias al instante",
@@ -3569,39 +3587,45 @@
         "desc": "Debate de noche y casos resonantes",
         "start": 1796256000000,
         "end": 1796266800000
+      },
+      {
+        "title": "Crónica de Madrugada",
+        "desc": "Noticias al instante",
+        "start": 1796266800000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Es Muy Temprano",
+        "desc": "Móviles en vivo y transporte",
+        "start": 1796288400000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Tiempo Real",
+        "desc": "Casos policiales y reclamos sociales",
+        "start": 1796302800000,
+        "end": 1796313600000
+      },
+      {
+        "title": "Santo Día",
+        "desc": "Información con el estilo característico de Crónica",
+        "start": 1796313600000,
+        "end": 1796328000000
+      },
+      {
+        "title": "El Noticiero de Crónica",
+        "desc": "Toda la verdad al instante",
+        "start": 1796328000000,
+        "end": 1796342400000
+      },
+      {
+        "title": "Crónica Central",
+        "desc": "Debate de noche y casos resonantes",
+        "start": 1796342400000,
+        "end": 1796353200000
       }
     ],
     "canal_26": [
-      {
-        "title": "26 Noticias Noche",
-        "desc": "Resumen de las noticias mundiales",
-        "start": 1796007600000,
-        "end": 1796032800000
-      },
-      {
-        "title": "La Mañana de 26",
-        "desc": "Información internacional y mercados",
-        "start": 1796032800000,
-        "end": 1796050800000
-      },
-      {
-        "title": "26 Noticias Tarde",
-        "desc": "Geopolítica, guerras y panorama global",
-        "start": 1796050800000,
-        "end": 1796068800000
-      },
-      {
-        "title": "26 Global",
-        "desc": "Informes especiales y corresponsales",
-        "start": 1796068800000,
-        "end": 1796083200000
-      },
-      {
-        "title": "Noche 26",
-        "desc": "Análisis de la actualidad internacional",
-        "start": 1796083200000,
-        "end": 1796094000000
-      },
       {
         "title": "26 Noticias Noche",
         "desc": "Resumen de las noticias mundiales",
@@ -3661,6 +3685,36 @@
         "desc": "Análisis de la actualidad internacional",
         "start": 1796256000000,
         "end": 1796266800000
+      },
+      {
+        "title": "26 Noticias Noche",
+        "desc": "Resumen de las noticias mundiales",
+        "start": 1796266800000,
+        "end": 1796292000000
+      },
+      {
+        "title": "La Mañana de 26",
+        "desc": "Información internacional y mercados",
+        "start": 1796292000000,
+        "end": 1796310000000
+      },
+      {
+        "title": "26 Noticias Tarde",
+        "desc": "Geopolítica, guerras y panorama global",
+        "start": 1796310000000,
+        "end": 1796328000000
+      },
+      {
+        "title": "26 Global",
+        "desc": "Informes especiales y corresponsales",
+        "start": 1796328000000,
+        "end": 1796342400000
+      },
+      {
+        "title": "Noche 26",
+        "desc": "Análisis de la actualidad internacional",
+        "start": 1796342400000,
+        "end": 1796353200000
       }
     ]
   }
