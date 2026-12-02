@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.4.apk",
-  "releaseNotes": "• Zapping corregido: D-Pad Arriba pasa al canal siguiente (1 a 2, 2 a 3) y Abajo al anterior\n• Removidas opciones web de respaldo para TNT Sports y ESPN Premium\n• Compatibilidad con botones de control remoto físico CHANNEL UP/DOWN",
-  "updated_at": "2026-10-14"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.5.apk",
+  "releaseNotes": "• Corregida la obtención de tokens Flow (verifica HTTP 200 en los seeds y descarta nodos 403)\n• Refresco automático del token al reintentar un canal con error",
+  "updated_at": "2026-12-02"
 }
