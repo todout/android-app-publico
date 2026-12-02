@@ -13,8 +13,8 @@ Puedes acortar estas URLs o ingresarlas directamente en **Downloader**:
   ```
   https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_latest.apk
   ```
-- **Versión específica actual (v1.5)**:
-  `https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.5.apk`
+- **Versión específica actual (v1.6)**:
+  `https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.6.apk`
 - Incluye zapping con Arriba/Abajo (Arriba canal siguiente, Abajo anterior), lista de canales con OK sin pausar directo, barra inferior con Izquierda/Derecha, rebobinado acelerado continuo y auto-actualizaciones.
 - Se puede instalar en paralelo con la versión clásica sin pisarse (package `com.leichtvplus.tv`).
 
@@ -23,8 +23,8 @@ Puedes acortar estas URLs o ingresarlas directamente en **Downloader**:
   ```
   https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTV_latest.apk
   ```
-- **Versión específica actual (v1.6)**:
-  `https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTV_v1.6.apk`
+- **Versión específica actual (v1.7)**:
+  `https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTV_v1.7.apk`
 - Compatible con **Android TV, TV Boxes, Teléfonos y Tablets**:
   - En móviles y tablets arranca en pantalla completa apaisada.
   - Zapping táctil vertical: desliza el dedo hacia arriba o abajo para cambiar de canal instantáneamente.

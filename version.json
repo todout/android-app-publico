@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTV_v1.6.apk",
-  "releaseNotes": "• Corregida la obtención de tokens Flow (verifica HTTP 200 y refresca automáticamente ante errores 403)\n• Nuevo sistema de auto-actualización integrado para TV, tablets y móviles",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTV_v1.7.apk",
+  "releaseNotes": "• Nueva fuente principal de tokens Flow autenticados (mensajerofm.org) verificados con HTTP 200 ante el bloqueo de chromecast.cvattv.com.ar\n• Respaldo automático con seeds directos de Flow",
   "updated_at": "2026-12-02"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.5.apk",
-  "releaseNotes": "• Corregida la obtención de tokens Flow (verifica HTTP 200 en los seeds y descarta nodos 403)\n• Refresco automático del token al reintentar un canal con error",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.6.apk",
+  "releaseNotes": "• Nueva fuente principal de tokens Flow autenticados (mensajerofm.org) verificados con HTTP 200 ante el bloqueo de chromecast.cvattv.com.ar\n• Respaldo automático con seeds directos de Flow",
   "updated_at": "2026-12-02"
 }
