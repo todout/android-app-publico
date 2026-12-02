@@ -1,43 +1,7 @@
 {
-  "updated_at": "2026-12-02T03:30:11.290763+00:00",
+  "updated_at": "2026-12-02T15:00:10.855003+00:00",
   "channels": {
     "el_trece": [
-      {
-        "title": "¡Ahora caigo!",
-        "desc": "",
-        "start": 1796159700000,
-        "end": 1796166000000
-      },
-      {
-        "title": "Telenoche",
-        "desc": "",
-        "start": 1796166000000,
-        "end": 1796169600000
-      },
-      {
-        "title": "Es mi sueño",
-        "desc": "",
-        "start": 1796169600000,
-        "end": 1796175000000
-      },
-      {
-        "title": "Otro día perdido",
-        "desc": "",
-        "start": 1796175000000,
-        "end": 1796181300000
-      },
-      {
-        "title": "Síntesis",
-        "desc": "",
-        "start": 1796181300000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Cucinare",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796184900000
-      },
       {
         "title": "Fuera del aire",
         "desc": "",
@@ -121,63 +85,45 @@
         "desc": "",
         "start": 1796267700000,
         "end": 1796270400000
+      },
+      {
+        "title": "Cucinare",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796271300000
+      },
+      {
+        "title": "Fuera del aire",
+        "desc": "",
+        "start": 1796271300000,
+        "end": 1796290200000
+      },
+      {
+        "title": "Tiempo del tiempo",
+        "desc": "",
+        "start": 1796290200000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Arriba argentinos",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796299200000
+      },
+      {
+        "title": "La mañana con Moria",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796304600000
+      },
+      {
+        "title": "Puro show",
+        "desc": "",
+        "start": 1796304600000,
+        "end": 1796311800000
       }
     ],
     "america_tv": [
-      {
-        "title": "América Noticias",
-        "desc": "",
-        "start": 1796157900000,
-        "end": 1796162400000
-      },
-      {
-        "title": "Sálvese Quien Pueda",
-        "desc": "",
-        "start": 1796162400000,
-        "end": 1796166000000
-      },
-      {
-        "title": "LAM",
-        "desc": "",
-        "start": 1796166000000,
-        "end": 1796173200000
-      },
-      {
-        "title": "BTV, Buena Televisión",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Paso en América",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796180400000
-      },
-      {
-        "title": "Polémica en El Bar",
-        "desc": "",
-        "start": 1796180400000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Intrusos",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796191200000
-      },
-      {
-        "title": "El diario de Mariana",
-        "desc": "",
-        "start": 1796191200000,
-        "end": 1796196600000
-      },
-      {
-        "title": "Primicias YA",
-        "desc": "",
-        "start": 1796196600000,
-        "end": 1796202000000
-      },
       {
         "title": "Arriba América",
         "desc": "",
@@ -255,81 +201,51 @@
         "desc": "",
         "start": 1796266800000,
         "end": 1796270400000
+      },
+      {
+        "title": "Intrusos",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796277600000
+      },
+      {
+        "title": "El diario de Mariana",
+        "desc": "",
+        "start": 1796277600000,
+        "end": 1796283000000
+      },
+      {
+        "title": "Primicias YA",
+        "desc": "",
+        "start": 1796283000000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Arriba América",
+        "desc": "",
+        "start": 1796288400000,
+        "end": 1796295600000
+      },
+      {
+        "title": "Desayuno Americano",
+        "desc": "",
+        "start": 1796295600000,
+        "end": 1796302800000
+      },
+      {
+        "title": "La mañana de Lape",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Lape Club social informativo",
+        "desc": "",
+        "start": 1796310000000,
+        "end": 1796313600000
       }
     ],
     "cnn_espanol": [
-      {
-        "title": "Deportes CNN",
-        "desc": "",
-        "start": 1796158800000,
-        "end": 1796162400000
-      },
-      {
-        "title": "Directo USA con Juan Lopez",
-        "desc": "",
-        "start": 1796162400000,
-        "end": 1796166000000
-      },
-      {
-        "title": "Perspectivas desde Mexico",
-        "desc": "",
-        "start": 1796166000000,
-        "end": 1796169600000
-      },
-      {
-        "title": "Directo USA con Juan Lopez",
-        "desc": "",
-        "start": 1796169600000,
-        "end": 1796173200000
-      },
-      {
-        "title": "CNN Negocios con Gabi Frías",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Conclusiones",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796180400000
-      },
-      {
-        "title": "Deportes CNN",
-        "desc": "",
-        "start": 1796180400000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Perspectivas desde Mexico",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Directo USA con Juan Lopez",
-        "desc": "",
-        "start": 1796187600000,
-        "end": 1796191200000
-      },
-      {
-        "title": "CNN Negocios con Gabi Frías",
-        "desc": "",
-        "start": 1796191200000,
-        "end": 1796194800000
-      },
-      {
-        "title": "Conclusiones",
-        "desc": "",
-        "start": 1796194800000,
-        "end": 1796198400000
-      },
-      {
-        "title": "Aristegui",
-        "desc": "",
-        "start": 1796198400000,
-        "end": 1796200200000
-      },
       {
         "title": "Deportes CNN",
         "desc": "",
@@ -437,27 +353,75 @@
         "desc": "",
         "start": 1796266800000,
         "end": 1796270400000
+      },
+      {
+        "title": "Perspectivas desde Mexico",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796274000000
+      },
+      {
+        "title": "Directo USA con Juan Lopez",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796277600000
+      },
+      {
+        "title": "CNN Negocios con Gabi Frías",
+        "desc": "",
+        "start": 1796277600000,
+        "end": 1796281200000
+      },
+      {
+        "title": "Conclusiones",
+        "desc": "",
+        "start": 1796281200000,
+        "end": 1796284800000
+      },
+      {
+        "title": "Aristegui",
+        "desc": "",
+        "start": 1796284800000,
+        "end": 1796286600000
+      },
+      {
+        "title": "Deportes CNN",
+        "desc": "",
+        "start": 1796286600000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Perspectivas desde Mexico",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796295600000
+      },
+      {
+        "title": "CNN Negocios con Gabi Frías",
+        "desc": "",
+        "start": 1796295600000,
+        "end": 1796299200000
+      },
+      {
+        "title": "Deportes CNN",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Café CNN",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Café CNN",
+        "desc": "",
+        "start": 1796310000000,
+        "end": 1796313600000
       }
     ],
     "cartoon_network": [
-      {
-        "title": "Canal no disponible",
-        "desc": "",
-        "start": 1796158800000,
-        "end": 1796173200000
-      },
-      {
-        "title": "Canal no disponible",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Canal no disponible",
-        "desc": "",
-        "start": 1796187600000,
-        "end": 1796202000000
-      },
       {
         "title": "Canal no disponible",
         "desc": "",
@@ -487,39 +451,27 @@
         "desc": "",
         "start": 1796259600000,
         "end": 1796274000000
+      },
+      {
+        "title": "Canal no disponible",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Canal no disponible",
+        "desc": "",
+        "start": 1796288400000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Canal no disponible",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796317200000
       }
     ],
     "cinecanal": [
-      {
-        "title": "En sus zapatos",
-        "desc": "",
-        "start": 1796154840000,
-        "end": 1796164500000
-      },
-      {
-        "title": "Moulin Rouge! Amor en Rojo",
-        "desc": "",
-        "start": 1796164500000,
-        "end": 1796173200000
-      },
-      {
-        "title": "Absolutamente fabulosas",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796179800000
-      },
-      {
-        "title": "Los ojos de Tammy Faye",
-        "desc": "The Eyes of Tammy Faye es una mirada íntima al extraordinario ascenso, caída y redención de la tele evangelista Tammy Faye Bakker (Jessica Chastain). En las décadas de 1970 y 1980, Tammy Faye y su esposo, Jim Bakker (Andrew Garfield), surgieron desde sus humildes comienzos para crear la red de transmisión religiosa y el parque temático más grande del mundo, y fueron venerados por su mensaje de amor, aceptación y prosperidad. Tammy Faye era legendaria por sus pestañas indelebles, su canto idiosincrásico y su entusiasmo por abrazar a personas de todos los ámbitos de la vida. Sin embargo, no pasó mucho tiempo antes de que las irregularidades financieras, los rivales intrigantes y el escándalo derrocaran su imperio cuidadosamente construido.",
-        "start": 1796179800000,
-        "end": 1796188560000
-      },
-      {
-        "title": "Una Ciudad Despiadada",
-        "desc": "",
-        "start": 1796188560000,
-        "end": 1796195760000
-      },
       {
         "title": "Across the River and Into the Trees",
         "desc": "",
@@ -567,177 +519,45 @@
         "desc": "",
         "start": 1796259600000,
         "end": 1796269260000
+      },
+      {
+        "title": "Stuber: Locos al Volante",
+        "desc": "Cuando un conductor de Uber llamado Stu (Kumail Nanjiani) recoge a un pasajero llamado Vic (Dave Bautista) que resulta ser un policía que está tras el rastro de un asesino brutal, Stu se ve envuelto en una terrible experiencia en la que trata desesperadamente de aferrarse a su ingenio.",
+        "start": 1796269260000,
+        "end": 1796275080000
+      },
+      {
+        "title": "The beach",
+        "desc": "",
+        "start": 1796275080000,
+        "end": 1796281260000
+      },
+      {
+        "title": "Los pingüinos de papá",
+        "desc": "",
+        "start": 1796281260000,
+        "end": 1796286540000
+      },
+      {
+        "title": "Henry & Klauss Maestros de la magia",
+        "desc": "",
+        "start": 1796286540000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Jamás Besada",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796302200000
+      },
+      {
+        "title": "Amor sin barreras",
+        "desc": "",
+        "start": 1796302200000,
+        "end": 1796313540000
       }
     ],
     "disney_channel": [
-      {
-        "title": "Dragon Striker",
-        "desc": "",
-        "start": 1796160480000,
-        "end": 1796162340000
-      },
-      {
-        "title": "Los Hechiceros Más Allá De Waverly Place",
-        "desc": "",
-        "start": 1796162340000,
-        "end": 1796164140000
-      },
-      {
-        "title": "Mejores enemigas",
-        "desc": "",
-        "start": 1796164140000,
-        "end": 1796165820000
-      },
-      {
-        "title": "Vampirina Una Vampirina adolescente",
-        "desc": "",
-        "start": 1796165820000,
-        "end": 1796167740000
-      },
-      {
-        "title": "Jessie",
-        "desc": "",
-        "start": 1796167740000,
-        "end": 1796169420000
-      },
-      {
-        "title": "Academia de brujas",
-        "desc": "",
-        "start": 1796169420000,
-        "end": 1796170320000
-      },
-      {
-        "title": "Academia de brujas",
-        "desc": "",
-        "start": 1796170320000,
-        "end": 1796171400000
-      },
-      {
-        "title": "Hannah Montana",
-        "desc": "",
-        "start": 1796171400000,
-        "end": 1796173020000
-      },
-      {
-        "title": "¡Buena suerte, Charlie!",
-        "desc": "",
-        "start": 1796173020000,
-        "end": 1796174760000
-      },
-      {
-        "title": "Electric Bloom La mejor banda del mundo",
-        "desc": "",
-        "start": 1796174760000,
-        "end": 1796176320000
-      },
-      {
-        "title": "Acampados",
-        "desc": "",
-        "start": 1796176320000,
-        "end": 1796178000000
-      },
-      {
-        "title": "Vampirina Una Vampirina adolescente",
-        "desc": "",
-        "start": 1796178000000,
-        "end": 1796179800000
-      },
-      {
-        "title": "Amphibia",
-        "desc": "Anfibilandia narra las aventuras cómicas de Anne Boonchuy, de 13 años, quien después de robar una misteriosa caja de música, es transportada mágicamente al mundo de Anfibilandia, un pantano salvaje lleno de ranas parlantes. Con la ayuda de una joven rana aventurera y curiosa llamada Sprig, Anne se transformará de monstruo a héroe y descubrirá la primera amistad verdadera de su vida.",
-        "start": 1796179800000,
-        "end": 1796181360000
-      },
-      {
-        "title": "Phineas y Ferb",
-        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796181360000,
-        "end": 1796182860000
-      },
-      {
-        "title": "StuGo Campamento de verano",
-        "desc": "",
-        "start": 1796182860000,
-        "end": 1796184240000
-      },
-      {
-        "title": "Zombies la serie re-animada",
-        "desc": "",
-        "start": 1796184240000,
-        "end": 1796185680000
-      },
-      {
-        "title": "Miraculous: Las aventuras de Ladybug",
-        "desc": "",
-        "start": 1796185680000,
-        "end": 1796187060000
-      },
-      {
-        "title": "La casa Búho",
-        "desc": "",
-        "start": 1796187060000,
-        "end": 1796188440000
-      },
-      {
-        "title": "Los Vecinos Green",
-        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
-        "start": 1796188440000,
-        "end": 1796189760000
-      },
-      {
-        "title": "Los Hechiceros Más Allá De Waverly Place",
-        "desc": "",
-        "start": 1796189760000,
-        "end": 1796191200000
-      },
-      {
-        "title": "Jessie",
-        "desc": "",
-        "start": 1796191200000,
-        "end": 1796192640000
-      },
-      {
-        "title": "Los hechiceros de Waverly Place",
-        "desc": "",
-        "start": 1796192640000,
-        "end": 1796194080000
-      },
-      {
-        "title": "Kiff",
-        "desc": "",
-        "start": 1796194080000,
-        "end": 1796195400000
-      },
-      {
-        "title": "Los Vecinos Green",
-        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
-        "start": 1796195400000,
-        "end": 1796196780000
-      },
-      {
-        "title": "Miraculous: Las aventuras de Ladybug",
-        "desc": "",
-        "start": 1796196780000,
-        "end": 1796198160000
-      },
-      {
-        "title": "Las aventuras enredadas de Rapunzel",
-        "desc": "",
-        "start": 1796198160000,
-        "end": 1796199540000
-      },
-      {
-        "title": "Star vs. Las Fuerzas del Mal",
-        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
-        "start": 1796199540000,
-        "end": 1796200440000
-      },
-      {
-        "title": "Star vs. Las Fuerzas del Mal",
-        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
-        "start": 1796200440000,
-        "end": 1796201160000
-      },
       {
         "title": "Miraculous: Las aventuras de Ladybug",
         "desc": "",
@@ -995,75 +815,159 @@
         "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
         "start": 1796268600000,
         "end": 1796270400000
+      },
+      {
+        "title": "StuGo Campamento de verano",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796272200000
+      },
+      {
+        "title": "Zombies la serie re-animada",
+        "desc": "",
+        "start": 1796272200000,
+        "end": 1796274000000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796275800000
+      },
+      {
+        "title": "La casa Búho",
+        "desc": "",
+        "start": 1796275800000,
+        "end": 1796277600000
+      },
+      {
+        "title": "Los Vecinos Green",
+        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
+        "start": 1796277600000,
+        "end": 1796279400000
+      },
+      {
+        "title": "Los Hechiceros Más Allá De Waverly Place",
+        "desc": "",
+        "start": 1796279400000,
+        "end": 1796281200000
+      },
+      {
+        "title": "Jessie",
+        "desc": "",
+        "start": 1796281200000,
+        "end": 1796283000000
+      },
+      {
+        "title": "Los hechiceros de Waverly Place",
+        "desc": "",
+        "start": 1796283000000,
+        "end": 1796284800000
+      },
+      {
+        "title": "Kiff",
+        "desc": "",
+        "start": 1796284800000,
+        "end": 1796286600000
+      },
+      {
+        "title": "Los Vecinos Green",
+        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
+        "start": 1796286600000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1796288400000,
+        "end": 1796290200000
+      },
+      {
+        "title": "Las aventuras enredadas de Rapunzel",
+        "desc": "",
+        "start": 1796290200000,
+        "end": 1796291700000
+      },
+      {
+        "title": "Star vs. Las Fuerzas del Mal",
+        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
+        "start": 1796291700000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Star vs. Las Fuerzas del Mal",
+        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
+        "start": 1796292000000,
+        "end": 1796293800000
+      },
+      {
+        "title": "Phineas y Ferb",
+        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
+        "start": 1796293800000,
+        "end": 1796295600000
+      },
+      {
+        "title": "Gravity Falls: Un Verano de Misterios",
+        "desc": "Los hermanos gemelos Dipper y Mabel Pines se encuentran en una aventura inesperada cuando pasan el verano con su tío abuelo en la misteriosa ciudad de Gravity Falls. A su llegada, el tío abuelo de Dipper y Mabel, también conocido como Grunkle Stan, solicita la ayuda de los hermanos para dirigir The Mystery Shack, una divertida trampa turística que cobra demasiado a los clientes desprevenidos. Aunque Dipper y Mabe descubren rápidamente que The Mystery Shack es un engaño, sienten que hay algo extraño en su nueva ciudad y juntos comienzan a descubrir los secretos de Gravity Falls.",
+        "start": 1796295600000,
+        "end": 1796297400000
+      },
+      {
+        "title": "Los Vecinos Green",
+        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
+        "start": 1796297400000,
+        "end": 1796299200000
+      },
+      {
+        "title": "Kiff",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796300700000
+      },
+      {
+        "title": "Phineas and Ferb",
+        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
+        "start": 1796300700000,
+        "end": 1796301000000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1796301000000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796304600000
+      },
+      {
+        "title": "Amphibia",
+        "desc": "Anfibilandia narra las aventuras cómicas de Anne Boonchuy, de 13 años, quien después de robar una misteriosa caja de música, es transportada mágicamente al mundo de Anfibilandia, un pantano salvaje lleno de ranas parlantes. Con la ayuda de una joven rana aventurera y curiosa llamada Sprig, Anne se transformará de monstruo a héroe y descubrirá la primera amistad verdadera de su vida.",
+        "start": 1796304600000,
+        "end": 1796306400000
+      },
+      {
+        "title": "Hamster & Gretel",
+        "desc": "",
+        "start": 1796306400000,
+        "end": 1796308200000
+      },
+      {
+        "title": "Zombies la serie re-animada",
+        "desc": "",
+        "start": 1796308200000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Phineas y Ferb",
+        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
+        "start": 1796310000000,
+        "end": 1796311800000
       }
     ],
     "espn_1": [
-      {
-        "title": "ESPN F360",
-        "desc": "",
-        "start": 1796158800000,
-        "end": 1796162400000
-      },
-      {
-        "title": "Equipo F",
-        "desc": "",
-        "start": 1796162400000,
-        "end": 1796167800000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796167800000,
-        "end": 1796173200000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796173200000,
-        "end": 1796176800000
-      },
-      {
-        "title": "ESPN F10",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796180400000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796180400000,
-        "end": 1796184000000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796184000000,
-        "end": 1796187600000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796187600000,
-        "end": 1796191200000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796191200000,
-        "end": 1796194800000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796194800000,
-        "end": 1796198400000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796198400000,
-        "end": 1796202000000
-      },
       {
         "title": "SportsCenter",
         "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
@@ -1141,63 +1045,69 @@
         "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
         "start": 1796266800000,
         "end": 1796270400000
-      }
-    ],
-    "espn_2": [
-      {
-        "title": "Coventry City vs. Ipswich Town",
-        "desc": "El Coventry City Football Club se enfrenta al Ipswich Town Football Club.",
-        "start": 1796154600000,
-        "end": 1796162100000
       },
       {
         "title": "SportsCenter",
         "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796162100000,
-        "end": 1796167800000
+        "start": 1796270400000,
+        "end": 1796274000000
       },
       {
-        "title": "El Show de la Copa Libertadores",
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796274000000,
+        "end": 1796277600000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796277600000,
+        "end": 1796281200000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796281200000,
+        "end": 1796284800000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796284800000,
+        "end": 1796288400000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796288400000,
+        "end": 1796292000000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796292000000,
+        "end": 1796295600000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796295600000,
+        "end": 1796299200000
+      },
+      {
+        "title": "Buen día ESPN",
         "desc": "",
-        "start": 1796167800000,
-        "end": 1796169600000
+        "start": 1796299200000,
+        "end": 1796306400000
       },
       {
-        "title": "Fútbol Serie A",
+        "title": "ESPN F12",
         "desc": "",
-        "start": 1796169600000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Fútbol Serie A",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Italian Serie A Highlights",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Paris Saint-Germain vs. Lorient",
-        "desc": "El Paris Saint-Germain Football Club se enfrenta al Football Club Lorient.",
-        "start": 1796187600000,
-        "end": 1796194800000
-      },
-      {
-        "title": "Goles de la Premier League",
-        "desc": "",
-        "start": 1796194800000,
-        "end": 1796198400000
-      },
-      {
-        "title": "ESPN Compact",
-        "desc": "",
-        "start": 1796198400000,
-        "end": 1796202000000
-      },
+        "start": 1796306400000,
+        "end": 1796313600000
+      }
+    ],
+    "espn_2": [
       {
         "title": "ESPN Compact",
         "desc": "",
@@ -1293,63 +1203,69 @@
         "desc": "Desde el estadio Anoeta ubicado en San Sebastián, País Vasco, España, se enfrentan los equipos Real Sociedad de Fútbol versus el Real Madrid Club de Fútbol.",
         "start": 1796266800000,
         "end": 1796270400000
-      }
-    ],
-    "espn_3": [
-      {
-        "title": "Fútbol Serie A",
-        "desc": "",
-        "start": 1796155200000,
-        "end": 1796162400000
       },
       {
-        "title": "World Rugby Sevens Series",
+        "title": "Brentford vs. Arsenal",
+        "desc": "El Brentford Football Club se enfrenta al Arsenal Football Club.",
+        "start": 1796270400000,
+        "end": 1796277600000
+      },
+      {
+        "title": "Rugby de Francia",
         "desc": "",
-        "start": 1796162400000,
-        "end": 1796166000000
+        "start": 1796277600000,
+        "end": 1796279400000
+      },
+      {
+        "title": "ATP Tour Uncovered",
+        "desc": "",
+        "start": 1796279400000,
+        "end": 1796281200000
+      },
+      {
+        "title": "Liverpool vs. Sunderland",
+        "desc": "El Liverpool Football Club se enfrenta al Sunderland Association Football Club.",
+        "start": 1796281200000,
+        "end": 1796288400000
       },
       {
         "title": "ESPN Compact",
         "desc": "",
-        "start": 1796166000000,
-        "end": 1796169600000
+        "start": 1796288400000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Real Sociedad vs. Real Madrid",
+        "desc": "Desde el estadio Anoeta ubicado en San Sebastián, País Vasco, España, se enfrentan los equipos Real Sociedad de Fútbol versus el Real Madrid Club de Fútbol.",
+        "start": 1796292000000,
+        "end": 1796295600000
       },
       {
         "title": "SailGP Racing",
         "desc": "",
-        "start": 1796169600000,
-        "end": 1796173200000
+        "start": 1796295600000,
+        "end": 1796299200000
       },
       {
-        "title": "Hockey NHL",
+        "title": "Fútbol Serie A",
         "desc": "",
-        "start": 1796173200000,
-        "end": 1796182200000
+        "start": 1796299200000,
+        "end": 1796306400000
       },
       {
-        "title": "FIM Road Racing World Championship Highlights",
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1796306400000,
+        "end": 1796310000000
+      },
+      {
+        "title": "ESPN Compact",
         "desc": "",
-        "start": 1796182200000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Goles de la Premier League",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Espanyol vs. Getafe",
-        "desc": "El Reial Club Deportiu Espanyol de Barcelona se enfrenta al Getafe Club de Fútbol.",
-        "start": 1796187600000,
-        "end": 1796194800000
-      },
-      {
-        "title": "Everton vs. Liverpool",
-        "desc": "El Everton Football Club se enfrenta al Liverpool Football Club.",
-        "start": 1796194800000,
-        "end": 1796202000000
-      },
+        "start": 1796310000000,
+        "end": 1796313600000
+      }
+    ],
+    "espn_3": [
       {
         "title": "Tit. Original Fútbol Premier League. Soccer Jornada 12 de la temporada 2026-27 de la Premier League",
         "desc": "",
@@ -1469,141 +1385,63 @@
         "desc": "El Coventry City Football Club se enfrenta al Ipswich Town Football Club.",
         "start": 1796266800000,
         "end": 1796274000000
+      },
+      {
+        "title": "Espanyol vs. Getafe",
+        "desc": "El Reial Club Deportiu Espanyol de Barcelona se enfrenta al Getafe Club de Fútbol.",
+        "start": 1796274000000,
+        "end": 1796281200000
+      },
+      {
+        "title": "Fútbol Serie A",
+        "desc": "",
+        "start": 1796281200000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Coventry City vs. Ipswich Town",
+        "desc": "El Coventry City Football Club se enfrenta al Ipswich Town Football Club.",
+        "start": 1796288400000,
+        "end": 1796295600000
+      },
+      {
+        "title": "Goles de la Eredivisie",
+        "desc": "",
+        "start": 1796295600000,
+        "end": 1796299200000
+      },
+      {
+        "title": "2026 Presidents Cup Official Film",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796302800000
+      },
+      {
+        "title": "ESPN Compact",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796306400000
+      },
+      {
+        "title": "Inside Serie A",
+        "desc": "",
+        "start": 1796306400000,
+        "end": 1796308200000
+      },
+      {
+        "title": "Bundesliga Preview Show",
+        "desc": "",
+        "start": 1796308200000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Atlético Mineiro vs. Boca Juniors",
+        "desc": "El Atlético Mineiro de Belo Horizonte se enfrenta al Club Atlético Boca Juniors de Buenos Aires.",
+        "start": 1796310000000,
+        "end": 1796317200000
       }
     ],
     "el_gourmet": [
-      {
-        "title": "La cocina de los recuerdo",
-        "desc": "",
-        "start": 1796160600000,
-        "end": 1796162400000
-      },
-      {
-        "title": "Productos españoles",
-        "desc": "",
-        "start": 1796162400000,
-        "end": 1796164200000
-      },
-      {
-        "title": "Especial Jamon Iberico",
-        "desc": "",
-        "start": 1796164200000,
-        "end": 1796166000000
-      },
-      {
-        "title": "Productos artesanos México",
-        "desc": "",
-        "start": 1796166000000,
-        "end": 1796167800000
-      },
-      {
-        "title": "Me voy a comer el mundo",
-        "desc": "",
-        "start": 1796167800000,
-        "end": 1796171400000
-      },
-      {
-        "title": "La ruta de los insectos",
-        "desc": "",
-        "start": 1796171400000,
-        "end": 1796173200000
-      },
-      {
-        "title": "Carne y Papa",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796175000000
-      },
-      {
-        "title": "Al fuego con Sonia",
-        "desc": "",
-        "start": 1796175000000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Dulces con historia",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796178600000
-      },
-      {
-        "title": "Destino México",
-        "desc": "",
-        "start": 1796178600000,
-        "end": 1796180400000
-      },
-      {
-        "title": "Productos españoles",
-        "desc": "",
-        "start": 1796180400000,
-        "end": 1796182200000
-      },
-      {
-        "title": "Especial Jamon Iberico",
-        "desc": "",
-        "start": 1796182200000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Simplemente Pia",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796185800000
-      },
-      {
-        "title": "Maestros del taco",
-        "desc": "",
-        "start": 1796185800000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Carne y Papa",
-        "desc": "",
-        "start": 1796187600000,
-        "end": 1796189400000
-      },
-      {
-        "title": "Productos artesanos México",
-        "desc": "",
-        "start": 1796189400000,
-        "end": 1796191200000
-      },
-      {
-        "title": "Todo sobre la carne",
-        "desc": "",
-        "start": 1796191200000,
-        "end": 1796193000000
-      },
-      {
-        "title": "Pueblos para comerselos Méx",
-        "desc": "",
-        "start": 1796193000000,
-        "end": 1796194800000
-      },
-      {
-        "title": "Fogones tradicionales Mé",
-        "desc": "",
-        "start": 1796194800000,
-        "end": 1796196600000
-      },
-      {
-        "title": "Dulces con historia",
-        "desc": "",
-        "start": 1796196600000,
-        "end": 1796198400000
-      },
-      {
-        "title": "La ruta del chile",
-        "desc": "",
-        "start": 1796198400000,
-        "end": 1796200200000
-      },
-      {
-        "title": "Hermana Verónica",
-        "desc": "",
-        "start": 1796200200000,
-        "end": 1796202000000
-      },
       {
         "title": "Fermentados con Sonia",
         "desc": "",
@@ -1807,39 +1645,147 @@
         "desc": "",
         "start": 1796266800000,
         "end": 1796270400000
+      },
+      {
+        "title": "Simplemente Pia",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796272200000
+      },
+      {
+        "title": "Maestros del mole",
+        "desc": "",
+        "start": 1796272200000,
+        "end": 1796274000000
+      },
+      {
+        "title": "Los Petersen en el norte arg",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796275800000
+      },
+      {
+        "title": "Los imperdibles CDMX",
+        "desc": "",
+        "start": 1796275800000,
+        "end": 1796277600000
+      },
+      {
+        "title": "Asado gaucho",
+        "desc": "",
+        "start": 1796277600000,
+        "end": 1796279400000
+      },
+      {
+        "title": "Fiestas con sabor mexican",
+        "desc": "",
+        "start": 1796279400000,
+        "end": 1796281200000
+      },
+      {
+        "title": "Fogones tradicionales Mé",
+        "desc": "",
+        "start": 1796281200000,
+        "end": 1796283000000
+      },
+      {
+        "title": "Dulces con historia",
+        "desc": "",
+        "start": 1796283000000,
+        "end": 1796284800000
+      },
+      {
+        "title": "La ruta de los insectos",
+        "desc": "",
+        "start": 1796284800000,
+        "end": 1796286600000
+      },
+      {
+        "title": "Hermana Verónica",
+        "desc": "",
+        "start": 1796286600000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Los favoritos de Sonia Ortiz",
+        "desc": "",
+        "start": 1796288400000,
+        "end": 1796290200000
+      },
+      {
+        "title": "Productos artesanos México",
+        "desc": "",
+        "start": 1796290200000,
+        "end": 1796292000000
+      },
+      {
+        "title": "La panaderia dulce de J Manuel",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796293800000
+      },
+      {
+        "title": "Los favoritos de Zahie",
+        "desc": "",
+        "start": 1796293800000,
+        "end": 1796295600000
+      },
+      {
+        "title": "Fiestas con sabor mexican",
+        "desc": "",
+        "start": 1796295600000,
+        "end": 1796297400000
+      },
+      {
+        "title": "Fiesta en casa Al aire libre",
+        "desc": "",
+        "start": 1796297400000,
+        "end": 1796299200000
+      },
+      {
+        "title": "Menú para todos los días",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796301000000
+      },
+      {
+        "title": "Amigos con mucho gusto",
+        "desc": "",
+        "start": 1796301000000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Las Mejores Recetas de Zahie",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796304600000
+      },
+      {
+        "title": "Estefi Express",
+        "desc": "",
+        "start": 1796304600000,
+        "end": 1796306400000
+      },
+      {
+        "title": "Productos artesanos México",
+        "desc": "",
+        "start": 1796306400000,
+        "end": 1796308200000
+      },
+      {
+        "title": "Fiestas con sabor mexican",
+        "desc": "",
+        "start": 1796308200000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Hermana Verónica",
+        "desc": "",
+        "start": 1796310000000,
+        "end": 1796311800000
       }
     ],
     "space": [
-      {
-        "title": "Rendirse jamás 4 La revuelta",
-        "desc": "",
-        "start": 1796160420000,
-        "end": 1796166720000
-      },
-      {
-        "title": "Spider-Man: Lejos de Casa",
-        "desc": "Nuestro vecino amigable superhéroe decide unirse a sus mejores amigos Ned (Jacob Batalon), Michelle \"MJ\" Jones (Zendaya) y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter (Tom Holland) para dejar atrás al súper heroico Spider-Man durante unas semanas se desecha rápidamente cuando acepta sin estar de acuerdo a Nick Fury (Samuel L. Jackson) para descubrir el misterio de varios ataques de criaturas elementales, ¡creando estragos en todo el continente!",
-        "start": 1796166720000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Spider-Man: Sin Camino a Casa",
-        "desc": "Por primera vez en la historia cinematográfica de Spider-Man, se revela la identidad de nuestro amigable héroe vecino, lo que pone sus responsabilidades de superhéroe en conflicto con su vida normal y pone en riesgo a quienes más le importan. Cuando solicita la ayuda del Doctor Strange (Benedict Cumberbatch) para restaurar su secreto, el hechizo abre un agujero en su mundo, liberando a los villanos más poderosos que jamás hayan luchado contra un Hombre Araña en cualquier universo. Ahora, Peter (Tom Holland) tendrá que superar su mayor desafío hasta el momento, que no solo alterará para siempre su propio futuro, si no el futuro del Multiverso.",
-        "start": 1796176800000,
-        "end": 1796186400000
-      },
-      {
-        "title": "Rendirse jamás 2 Combate final",
-        "desc": "",
-        "start": 1796186400000,
-        "end": 1796192820000
-      },
-      {
-        "title": "Misión: Imposible - Repercusión",
-        "desc": "En una peligrosa tarea para recuperar el plutonio robado, Ethan Hunt (Tom Cruise) elige salvar a su equipo sobre completar la misión, permitiendo que las armas nucleares caigan en manos de una red mortal de operativos altamente calificados que intentan destruir la civilización. Ahora, con el mundo en riesgo Ethan y su equipo del IMF se ven obligados a convertirse en socios – sin estar convencidos – con el agente de la CIA, August Walker (Henry Cavill) mientras ellos corren contra el tiempo para detener la lluvia nuclear.",
-        "start": 1796192820000,
-        "end": 1796201880000
-      },
       {
         "title": "SPL3 Paradoja",
         "desc": "",
@@ -1893,63 +1839,45 @@
         "desc": "",
         "start": 1796263200000,
         "end": 1796269260000
+      },
+      {
+        "title": "Rendirse jamás 4 La revuelta",
+        "desc": "",
+        "start": 1796269260000,
+        "end": 1796274960000
+      },
+      {
+        "title": "Minority Report sentencia previa",
+        "desc": "",
+        "start": 1796274960000,
+        "end": 1796284140000
+      },
+      {
+        "title": "El Vengador Del Futuro",
+        "desc": "",
+        "start": 1796284140000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Spider-Man: Un nuevo universo",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796299560000
+      },
+      {
+        "title": "Spider-Man: Lejos de Casa",
+        "desc": "Nuestro vecino amigable superhéroe decide unirse a sus mejores amigos Ned (Jacob Batalon), Michelle \"MJ\" Jones (Zendaya) y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter (Tom Holland) para dejar atrás al súper heroico Spider-Man durante unas semanas se desecha rápidamente cuando acepta sin estar de acuerdo a Nick Fury (Samuel L. Jackson) para descubrir el misterio de varios ataques de criaturas elementales, ¡creando estragos en todo el continente!",
+        "start": 1796299560000,
+        "end": 1796309280000
+      },
+      {
+        "title": "Spider-Man: Sin Camino a Casa",
+        "desc": "Por primera vez en la historia cinematográfica de Spider-Man, se revela la identidad de nuestro amigable héroe vecino, lo que pone sus responsabilidades de superhéroe en conflicto con su vida normal y pone en riesgo a quienes más le importan. Cuando solicita la ayuda del Doctor Strange (Benedict Cumberbatch) para restaurar su secreto, el hechizo abre un agujero en su mundo, liberando a los villanos más poderosos que jamás hayan luchado contra un Hombre Araña en cualquier universo. Ahora, Peter (Tom Holland) tendrá que superar su mayor desafío hasta el momento, que no solo alterará para siempre su propio futuro, si no el futuro del Multiverso.",
+        "start": 1796309280000,
+        "end": 1796320140000
       }
     ],
     "star_channel": [
-      {
-        "title": "La aldea",
-        "desc": "",
-        "start": 1796154780000,
-        "end": 1796162940000
-      },
-      {
-        "title": "¡Esto es Guerra!",
-        "desc": "Tuck (Tom Hardy) y Frank (Chris Pine) son buenos amigos y además ambos son agentes de la CIA. Pero esta amistad está por cambiar cuando ambos se dan cuenta que están saliendo con una chica llamada Lauren (Reese Witherspoon). Ahora cada uno utilizará lo aprendido en la CIA para espiar y entrometerse cuando estén saliendo con la chica que gusta a los dos buenos amigos.",
-        "start": 1796162940000,
-        "end": 1796169360000
-      },
-      {
-        "title": "Los Simpson",
-        "desc": "",
-        "start": 1796169360000,
-        "end": 1796171280000
-      },
-      {
-        "title": "Los Simpson",
-        "desc": "",
-        "start": 1796171280000,
-        "end": 1796173200000
-      },
-      {
-        "title": "El Archivo",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796181060000
-      },
-      {
-        "title": "Boda Sangrienta",
-        "desc": "Sigue a una joven novia, Grace (Samara Weaving), mientras se une a la familia rica y excéntrica de su nuevo esposo, Alex Le Domas (Mark O'Brien), en una larga tradición que se convierte en un juego letal con todos luchando por su supervivencia.",
-        "start": 1796181060000,
-        "end": 1796188140000
-      },
-      {
-        "title": "La cacería",
-        "desc": "",
-        "start": 1796188140000,
-        "end": 1796193300000
-      },
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796193300000,
-        "end": 1796195880000
-      },
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796195880000,
-        "end": 1796198400000
-      },
       {
         "title": "Henry & Klauss Maestros de la magia",
         "desc": "",
@@ -2021,51 +1949,57 @@
         "desc": "",
         "start": 1796266680000,
         "end": 1796274180000
+      },
+      {
+        "title": "Animales Corporativos",
+        "desc": "",
+        "start": 1796274180000,
+        "end": 1796279040000
+      },
+      {
+        "title": "Castle",
+        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
+        "start": 1796279040000,
+        "end": 1796281680000
+      },
+      {
+        "title": "Castle",
+        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
+        "start": 1796281680000,
+        "end": 1796284260000
+      },
+      {
+        "title": "Sin rodeos",
+        "desc": "",
+        "start": 1796284260000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Castle",
+        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
+        "start": 1796292000000,
+        "end": 1796295120000
+      },
+      {
+        "title": "Castle",
+        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
+        "start": 1796295120000,
+        "end": 1796299080000
+      },
+      {
+        "title": "¿Quién engañó a Roger Rabbit?",
+        "desc": "",
+        "start": 1796299080000,
+        "end": 1796306820000
+      },
+      {
+        "title": "The Second Best Exotic Marigold Hotel",
+        "desc": "",
+        "start": 1796306820000,
+        "end": 1796315940000
       }
     ],
     "tnt": [
-      {
-        "title": "Geo-Tormenta",
-        "desc": "",
-        "start": 1796158500000,
-        "end": 1796165580000
-      },
-      {
-        "title": "Una noche para sobrevivir",
-        "desc": "",
-        "start": 1796165580000,
-        "end": 1796173200000
-      },
-      {
-        "title": "S.W.A.T. Unidad especial",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796180820000
-      },
-      {
-        "title": "Matar o morir",
-        "desc": "",
-        "start": 1796180820000,
-        "end": 1796186220000
-      },
-      {
-        "title": "Mad Max III: más allá de la cúpula del trueno",
-        "desc": "",
-        "start": 1796186220000,
-        "end": 1796192700000
-      },
-      {
-        "title": "En brazos de un asesino",
-        "desc": "",
-        "start": 1796192700000,
-        "end": 1796198760000
-      },
-      {
-        "title": "Hollywood one on one",
-        "desc": "",
-        "start": 1796198760000,
-        "end": 1796202000000
-      },
       {
         "title": "El Grinch",
         "desc": "",
@@ -2119,69 +2053,51 @@
         "desc": "",
         "start": 1796267340000,
         "end": 1796274000000
+      },
+      {
+        "title": "En brazos de un asesino",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796280060000
+      },
+      {
+        "title": "Ganar o morir",
+        "desc": "",
+        "start": 1796280060000,
+        "end": 1796285820000
+      },
+      {
+        "title": "Hollywood one on one",
+        "desc": "",
+        "start": 1796285820000,
+        "end": 1796288400000
+      },
+      {
+        "title": "El Grinch",
+        "desc": "",
+        "start": 1796288400000,
+        "end": 1796290680000
+      },
+      {
+        "title": "Venganza despiadada",
+        "desc": "",
+        "start": 1796290680000,
+        "end": 1796297400000
+      },
+      {
+        "title": "S.W.A.T. Unidad especial",
+        "desc": "",
+        "start": 1796297400000,
+        "end": 1796304720000
+      },
+      {
+        "title": "Mortal Kombat: The Movie",
+        "desc": "",
+        "start": 1796304720000,
+        "end": 1796310840000
       }
     ],
     "telefe": [
-      {
-        "title": "Historias de corazón",
-        "desc": "",
-        "start": 1796157900000,
-        "end": 1796166000000
-      },
-      {
-        "title": "Telefe Noticias",
-        "desc": "",
-        "start": 1796166000000,
-        "end": 1796171400000
-      },
-      {
-        "title": "Popstars",
-        "desc": "",
-        "start": 1796171400000,
-        "end": 1796174100000
-      },
-      {
-        "title": "MasterChef Celebrity",
-        "desc": "",
-        "start": 1796174100000,
-        "end": 1796179500000
-      },
-      {
-        "title": "Staff",
-        "desc": "",
-        "start": 1796179500000,
-        "end": 1796181300000
-      },
-      {
-        "title": "Staff",
-        "desc": "",
-        "start": 1796181300000,
-        "end": 1796183100000
-      },
-      {
-        "title": "El Valor de Tus Joyas",
-        "desc": "",
-        "start": 1796183100000,
-        "end": 1796184900000
-      },
-      {
-        "title": "Popstars",
-        "desc": "",
-        "start": 1796184900000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Cortá Por Lozano",
-        "desc": "",
-        "start": 1796187600000,
-        "end": 1796194800000
-      },
-      {
-        "title": "A la Barbarossa",
-        "desc": "",
-        "start": 1796194800000,
-        "end": 1796202000000
-      },
       {
         "title": "Disney Junior",
         "desc": "",
@@ -2277,45 +2193,69 @@
         "desc": "",
         "start": 1796267700000,
         "end": 1796269500000
+      },
+      {
+        "title": "Intuiciones",
+        "desc": "",
+        "start": 1796269500000,
+        "end": 1796270400000
+      },
+      {
+        "title": "El Valor de Tus Joyas",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796271300000
+      },
+      {
+        "title": "Popstars",
+        "desc": "",
+        "start": 1796271300000,
+        "end": 1796274000000
+      },
+      {
+        "title": "Cortá Por Lozano",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796281200000
+      },
+      {
+        "title": "A la Barbarossa",
+        "desc": "",
+        "start": 1796281200000,
+        "end": 1796288400000
+      },
+      {
+        "title": "Disney Junior",
+        "desc": "",
+        "start": 1796288400000,
+        "end": 1796291100000
+      },
+      {
+        "title": "#Tt",
+        "desc": "",
+        "start": 1796291100000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Buen Telefe",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796301000000
+      },
+      {
+        "title": "A la Barbarossa",
+        "desc": "",
+        "start": 1796301000000,
+        "end": 1796309100000
+      },
+      {
+        "title": "Ariel en su salsa",
+        "desc": "",
+        "start": 1796309100000,
+        "end": 1796311800000
       }
     ],
     "tv_publica": [
-      {
-        "title": "Iluminadas",
-        "desc": "",
-        "start": 1796155200000,
-        "end": 1796162400000
-      },
-      {
-        "title": "Canal Siete Noticias",
-        "desc": "",
-        "start": 1796162400000,
-        "end": 1796167800000
-      },
-      {
-        "title": "La noche es nuestra",
-        "desc": "",
-        "start": 1796167800000,
-        "end": 1796173200000
-      },
-      {
-        "title": "Se siente Argentina",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Hay grip",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796180400000
-      },
-      {
-        "title": "Canal Siete Noticias",
-        "desc": "",
-        "start": 1796180400000,
-        "end": 1796182200000
-      },
       {
         "title": "Fuera del aire",
         "desc": "",
@@ -2429,69 +2369,45 @@
         "desc": "",
         "start": 1796268600000,
         "end": 1796291100000
+      },
+      {
+        "title": "Aires de campo",
+        "desc": "",
+        "start": 1796291100000,
+        "end": 1796292000000
+      },
+      {
+        "title": "Canal Siete Noticias",
+        "desc": "",
+        "start": 1796292000000,
+        "end": 1796295600000
+      },
+      {
+        "title": "Aire nacional",
+        "desc": "",
+        "start": 1796295600000,
+        "end": 1796299200000
+      },
+      {
+        "title": "ADN, buena salud",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Las mañanas con Andino",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Canal Siete Noticias",
+        "desc": "",
+        "start": 1796310000000,
+        "end": 1796315400000
       }
     ],
     "tyc_sports": [
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796155200000,
-        "end": 1796162400000
-      },
-      {
-        "title": "Presión alta",
-        "desc": "",
-        "start": 1796162400000,
-        "end": 1796169600000
-      },
-      {
-        "title": "Hay Equipo",
-        "desc": "",
-        "start": 1796169600000,
-        "end": 1796173200000
-      },
-      {
-        "title": "La noche de TyC Sports",
-        "desc": "",
-        "start": 1796173200000,
-        "end": 1796176800000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796176800000,
-        "end": 1796180400000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796180400000,
-        "end": 1796184000000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796184000000,
-        "end": 1796187600000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796187600000,
-        "end": 1796191200000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796191200000,
-        "end": 1796194800000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796194800000,
-        "end": 1796198400000
-      },
       {
         "title": "Sportia",
         "desc": "",
@@ -2563,6 +2479,66 @@
         "desc": "",
         "start": 1796266800000,
         "end": 1796270400000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796270400000,
+        "end": 1796274000000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796274000000,
+        "end": 1796277600000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796277600000,
+        "end": 1796281200000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796281200000,
+        "end": 1796284800000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796284800000,
+        "end": 1796293800000
+      },
+      {
+        "title": "La noche de TyC Sports",
+        "desc": "",
+        "start": 1796293800000,
+        "end": 1796299200000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796299200000,
+        "end": 1796302800000
+      },
+      {
+        "title": "Superfútbol",
+        "desc": "",
+        "start": 1796302800000,
+        "end": 1796306400000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1796306400000,
+        "end": 1796310000000
+      },
+      {
+        "title": "Dale al medio",
+        "desc": "",
+        "start": 1796310000000,
+        "end": 1796317200000
       }
     ],
     "tnt_sports_1": [
