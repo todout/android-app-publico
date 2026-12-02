@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTV_v1.6.apk",
+  "releaseNotes": "• Corregida la obtención de tokens Flow (verifica HTTP 200 y refresca automáticamente ante errores 403)\n• Nuevo sistema de auto-actualización integrado para TV, tablets y móviles",
+  "updated_at": "2026-12-02"
+}
