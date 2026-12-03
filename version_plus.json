@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.7.apk",
-  "releaseNotes": "• Renovación preventiva del token Flow en segundo plano cada 10 minutos\n• Reconexión silenciosa sin mostrar cartel de error ni spinner ante micro-cortes\n• Sincronización con Mutex y firma siempre fresca de canales Flow",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.8.apk",
+  "releaseNotes": "• Agregado PlayPrem (tv1.json) como respaldo automático de tokens Flow (descifrado AES-128-ECB + verificación HTTP 200)\n• Renovación preventiva en background cada 10 min y reconexión silenciosa sin spinner ni cartel",
   "updated_at": "2026-12-02"
 }
