@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.8.apk",
-  "releaseNotes": "• Agregado PlayPrem (tv1.json) como respaldo automático de tokens Flow (descifrado AES-128-ECB + verificación HTTP 200)\n• Renovación preventiva en background cada 10 min y reconexión silenciosa sin spinner ni cartel",
-  "updated_at": "2026-12-02"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.9.apk",
+  "releaseNotes": "• Prioridad a token propio por IP (chromecast.cvattv.com.ar → cdn.cvattv.com.ar) para máxima estabilidad y cero micro-cortes\n• Respaldos automáticos silenciosos (mensajerofm.org → PlayPrem) si Flow se satura en horario pico\n• Chequeo anti-spam en background (solo rota si el token falla o supera 40 min) sin mostrar spinner ni cartel",
+  "updated_at": "2026-12-04"
 }
