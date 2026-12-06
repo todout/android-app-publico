@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v1.9.apk",
-  "releaseNotes": "• Prioridad a token propio por IP (chromecast.cvattv.com.ar → cdn.cvattv.com.ar) para máxima estabilidad y cero micro-cortes\n• Respaldos automáticos silenciosos (mensajerofm.org → PlayPrem) si Flow se satura en horario pico\n• Chequeo anti-spam en background (solo rota si el token falla o supera 40 min) sin mostrar spinner ni cartel",
-  "updated_at": "2026-12-04"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v2.0.apk",
+  "releaseNotes": "Motor de tokens v3: generador CDN oficial de Flow (cuenta propia) + pool comunitario multi-feed con verificacion contra el canal real. Circuit breaker para seeds bloqueados (403) y rotacion sin devolver nunca un token muerto. Reproduccion con Origin correcto para evitar el 403 de segmentos en horario pico.",
+  "updated_at": "2026-12-06"
 }
