@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v2.0.apk",
-  "releaseNotes": "Motor de tokens v3: generador CDN oficial de Flow (cuenta propia) + pool comunitario multi-feed con verificacion contra el canal real. Circuit breaker para seeds bloqueados (403) y rotacion sin devolver nunca un token muerto. Reproduccion con Origin correcto para evitar el 403 de segmentos en horario pico.",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v2.1.apk",
+  "releaseNotes": "Correccion critica del motor de tokens: los tokens comunitarios se cortaban en el primer punto del JWT y la verificacion usaba el MPD (que Flow sirve sin token), por lo que la app tomaba tokens muertos y no reproducia. Ahora el JWT se extrae completo y se verifica contra un segmento real del canal.",
   "updated_at": "2026-12-06"
 }
