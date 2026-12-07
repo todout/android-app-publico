@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v2.1.apk",
-  "releaseNotes": "Correccion critica del motor de tokens: los tokens comunitarios se cortaban en el primer punto del JWT y la verificacion usaba el MPD (que Flow sirve sin token), por lo que la app tomaba tokens muertos y no reproducia. Ahora el JWT se extrae completo y se verifica contra un segmento real del canal.",
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://raw.githubusercontent.com/todout/android-app-publico/main/LeichTVPlus_v2.2.apk",
+  "releaseNotes": "Pool de tokens verificado por la Raspberry Pi: la app importa antes de reproducir los tokens que el broker chequea cada minuto contra el segmento real del canal, ordenados por estabilidad. Si Flow exige token para el MPD, ahora tambien se obtiene el init segment con el token.",
   "updated_at": "2026-12-06"
 }
