@@ -1,31 +1,7 @@
 {
-  "updated_at": "2026-12-10T15:00:10.477775+00:00",
+  "updated_at": "2026-12-10T21:15:08.468709+00:00",
   "channels": {
     "el_trece": [
-      {
-        "title": "Fuera del aire",
-        "desc": "",
-        "start": 1796876100000,
-        "end": 1796895000000
-      },
-      {
-        "title": "Tiempo del tiempo",
-        "desc": "",
-        "start": 1796895000000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Arriba argentinos",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796904000000
-      },
-      {
-        "title": "La mañana con Moria",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796909400000
-      },
       {
         "title": "Puro show",
         "desc": "",
@@ -121,27 +97,39 @@
         "desc": "",
         "start": 1796995800000,
         "end": 1797003000000
+      },
+      {
+        "title": "El Zorro",
+        "desc": "",
+        "start": 1797003000000,
+        "end": 1797004800000
+      },
+      {
+        "title": "Mediodía noticias",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797010200000
+      },
+      {
+        "title": "La cocina rebelde",
+        "desc": "",
+        "start": 1797010200000,
+        "end": 1797016500000
+      },
+      {
+        "title": "Cuestión de peso",
+        "desc": "",
+        "start": 1797016500000,
+        "end": 1797023700000
+      },
+      {
+        "title": "¡Ahora caigo!",
+        "desc": "",
+        "start": 1797023700000,
+        "end": 1797030000000
       }
     ],
     "america_tv": [
-      {
-        "title": "Arriba América",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796900400000
-      },
-      {
-        "title": "Desayuno Americano",
-        "desc": "",
-        "start": 1796900400000,
-        "end": 1796907600000
-      },
-      {
-        "title": "La mañana de Lape",
-        "desc": "",
-        "start": 1796907600000,
-        "end": 1796914800000
-      },
       {
         "title": "Lape Club social informativo",
         "desc": "",
@@ -243,39 +231,33 @@
         "desc": "",
         "start": 1797001200000,
         "end": 1797004800000
+      },
+      {
+        "title": "Intrusos",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797012000000
+      },
+      {
+        "title": "El diario de Mariana",
+        "desc": "",
+        "start": 1797012000000,
+        "end": 1797017400000
+      },
+      {
+        "title": "Primicias YA",
+        "desc": "",
+        "start": 1797017400000,
+        "end": 1797021900000
+      },
+      {
+        "title": "América Noticias",
+        "desc": "",
+        "start": 1797021900000,
+        "end": 1797026400000
       }
     ],
     "cnn_espanol": [
-      {
-        "title": "Deportes CNN",
-        "desc": "",
-        "start": 1796891400000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Perspectivas desde Mexico",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796900400000
-      },
-      {
-        "title": "CNN Negocios con Gabi Frías",
-        "desc": "",
-        "start": 1796900400000,
-        "end": 1796904000000
-      },
-      {
-        "title": "Deportes CNN",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796907600000
-      },
-      {
-        "title": "Café CNN",
-        "desc": "",
-        "start": 1796907600000,
-        "end": 1796914800000
-      },
       {
         "title": "Café CNN",
         "desc": "",
@@ -419,15 +401,39 @@
         "desc": "",
         "start": 1797001200000,
         "end": 1797004800000
+      },
+      {
+        "title": "Conclusiones",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797008400000
+      },
+      {
+        "title": "La historia completa",
+        "desc": "",
+        "start": 1797008400000,
+        "end": 1797012000000
+      },
+      {
+        "title": "Redacción con Nacho Girón",
+        "desc": "",
+        "start": 1797012000000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Redacción con Nacho Girón",
+        "desc": "",
+        "start": 1797019200000,
+        "end": 1797022800000
+      },
+      {
+        "title": "Deportes CNN",
+        "desc": "",
+        "start": 1797022800000,
+        "end": 1797026400000
       }
     ],
     "cartoon_network": [
-      {
-        "title": "Canal no disponible",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796907600000
-      },
       {
         "title": "Canal no disponible",
         "desc": "",
@@ -469,21 +475,21 @@
         "desc": "",
         "start": 1796994000000,
         "end": 1797008400000
+      },
+      {
+        "title": "Canal no disponible",
+        "desc": "",
+        "start": 1797008400000,
+        "end": 1797022800000
+      },
+      {
+        "title": "Canal no disponible",
+        "desc": "",
+        "start": 1797022800000,
+        "end": 1797037200000
       }
     ],
     "cinecanal": [
-      {
-        "title": "Algo azul",
-        "desc": "",
-        "start": 1796890680000,
-        "end": 1796896800000
-      },
-      {
-        "title": "La boda de Rosa",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796905680000
-      },
       {
         "title": "La delgada línea roja",
         "desc": "",
@@ -561,93 +567,27 @@
         "desc": "",
         "start": 1796999100000,
         "end": 1797005700000
+      },
+      {
+        "title": "Las vacaciones de la familia Johnson",
+        "desc": "",
+        "start": 1797005700000,
+        "end": 1797012780000
+      },
+      {
+        "title": "Víctor Frankenstein",
+        "desc": "El científico radical Víctor Frankenstein (James McAvoy) y su protegido igualmente brillante Igor Strausman (Daniel Radcliffe) comparten una visión noble de ayudar a la humanidad. Pero los experimentos de Víctor van demasiado lejos y su obsesión tiene consecuencias terribles. Sólo Igor puede traer a su amigo de vuelta y alejarlo del abismo de la locura y salvarlo de su monstruosa creación.",
+        "start": 1797012780000,
+        "end": 1797021060000
+      },
+      {
+        "title": "Prometeo",
+        "desc": "",
+        "start": 1797021060000,
+        "end": 1797030180000
       }
     ],
     "disney_channel": [
-      {
-        "title": "Las aventuras enredadas de Rapunzel",
-        "desc": "",
-        "start": 1796889600000,
-        "end": 1796893680000
-      },
-      {
-        "title": "Phineas y Ferb",
-        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796893680000,
-        "end": 1796895120000
-      },
-      {
-        "title": "Acampados",
-        "desc": "",
-        "start": 1796895120000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Star vs. Las Fuerzas del Mal",
-        "desc": "Después de algunas peleas audaces con monstruos de otro mundo, la princesa adolescente mágica Star Butterfly, amante de la diversión, es enviada por sus padres de la realeza a vivir con la familia Díaz en la Tierra, trayendo su propio estilo interdimensional único a su nuevo planeta. Con Marco, el hijo adolescente de la familia Diaz, esta estudiante de intercambio de otra dimensión se embarca en nuevas aventuras luchando contra villanos malvados en todo el multiverso y en la escuela secundaria, todo en un esfuerzo por proteger a su poderosa varita mágica que todavía está descubriendo cómo utilizar.",
-        "start": 1796896800000,
-        "end": 1796898300000
-      },
-      {
-        "title": "Phineas y Ferb",
-        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796898300000,
-        "end": 1796899860000
-      },
-      {
-        "title": "Phineas and Ferb",
-        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
-        "start": 1796899860000,
-        "end": 1796900580000
-      },
-      {
-        "title": "Gravity Falls: Un Verano de Misterios",
-        "desc": "Los hermanos gemelos Dipper y Mabel Pines se encuentran en una aventura inesperada cuando pasan el verano con su tío abuelo en la misteriosa ciudad de Gravity Falls. A su llegada, el tío abuelo de Dipper y Mabel, también conocido como Grunkle Stan, solicita la ayuda de los hermanos para dirigir The Mystery Shack, una divertida trampa turística que cobra demasiado a los clientes desprevenidos. Aunque Dipper y Mabe descubren rápidamente que The Mystery Shack es un engaño, sienten que hay algo extraño en su nueva ciudad y juntos comienzan a descubrir los secretos de Gravity Falls.",
-        "start": 1796900580000,
-        "end": 1796902080000
-      },
-      {
-        "title": "Los Vecinos Green",
-        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
-        "start": 1796902080000,
-        "end": 1796904000000
-      },
-      {
-        "title": "Kiff",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796905800000
-      },
-      {
-        "title": "Miraculous: Las aventuras de Ladybug",
-        "desc": "",
-        "start": 1796905800000,
-        "end": 1796907540000
-      },
-      {
-        "title": "Miraculous: Las aventuras de Ladybug",
-        "desc": "",
-        "start": 1796907540000,
-        "end": 1796909340000
-      },
-      {
-        "title": "Amphibia",
-        "desc": "Anfibilandia narra las aventuras cómicas de Anne Boonchuy, de 13 años, quien después de robar una misteriosa caja de música, es transportada mágicamente al mundo de Anfibilandia, un pantano salvaje lleno de ranas parlantes. Con la ayuda de una joven rana aventurera y curiosa llamada Sprig, Anne se transformará de monstruo a héroe y descubrirá la primera amistad verdadera de su vida.",
-        "start": 1796909340000,
-        "end": 1796911140000
-      },
-      {
-        "title": "Hamster & Gretel",
-        "desc": "",
-        "start": 1796911140000,
-        "end": 1796913000000
-      },
-      {
-        "title": "Zombies la serie re-animada",
-        "desc": "",
-        "start": 1796913000000,
-        "end": 1796914800000
-      },
       {
         "title": "Phineas y Ferb",
         "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
@@ -995,33 +935,87 @@
         "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
         "start": 1797001200000,
         "end": 1797003000000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1797003000000,
+        "end": 1797004800000
+      },
+      {
+        "title": "Hannah Montana",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797006600000
+      },
+      {
+        "title": "Hannah Montana",
+        "desc": "",
+        "start": 1797006600000,
+        "end": 1797008400000
+      },
+      {
+        "title": "Acampados",
+        "desc": "",
+        "start": 1797008400000,
+        "end": 1797010200000
+      },
+      {
+        "title": "Los Hechiceros Más Allá De Waverly Place",
+        "desc": "",
+        "start": 1797010200000,
+        "end": 1797012000000
+      },
+      {
+        "title": "Moon Girl y Devil, el dinosaurio",
+        "desc": "",
+        "start": 1797012000000,
+        "end": 1797013800000
+      },
+      {
+        "title": "Kiff",
+        "desc": "",
+        "start": 1797013800000,
+        "end": 1797015600000
+      },
+      {
+        "title": "Zombies la serie re-animada",
+        "desc": "",
+        "start": 1797015600000,
+        "end": 1797017400000
+      },
+      {
+        "title": "Gravity Falls: Un Verano de Misterios",
+        "desc": "Los hermanos gemelos Dipper y Mabel Pines se encuentran en una aventura inesperada cuando pasan el verano con su tío abuelo en la misteriosa ciudad de Gravity Falls. A su llegada, el tío abuelo de Dipper y Mabel, también conocido como Grunkle Stan, solicita la ayuda de los hermanos para dirigir The Mystery Shack, una divertida trampa turística que cobra demasiado a los clientes desprevenidos. Aunque Dipper y Mabe descubren rápidamente que The Mystery Shack es un engaño, sienten que hay algo extraño en su nueva ciudad y juntos comienzan a descubrir los secretos de Gravity Falls.",
+        "start": 1797017400000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Phineas y Ferb",
+        "desc": "La escuela está cerrada por el verano, y los hermanastros Phineas y Ferb deciden hacer de cada día una aventura, desde construir una montaña rusa que desafía a la muerte hasta surfear olas de marea para localizar el cerebro de Frankenstein. Sus audaces aventuras siempre terminan obstaculizando el estilo de su hermana adolescente, Candace, quien hace todo lo posible para exponer a mamá a lo que realmente está sucediendo, pero de alguna manera siempre parece fallar. Mientras tanto, el ornitorrinco mascota de mente simple de la familia lleva una doble vida como \"Agente P\" secreto y se enfrenta al malvado Dr. Doofenshmirtz para salvar el mundo. Hay muchas cosas que hacer antes de que empiecen las clases y Phineas y Ferb planean hacerlo todo.",
+        "start": 1797019200000,
+        "end": 1797021000000
+      },
+      {
+        "title": "Miraculous Tales of Ladybug and Cat Noir Chibi",
+        "desc": "",
+        "start": 1797021000000,
+        "end": 1797021300000
+      },
+      {
+        "title": "Miraculous: Las aventuras de Ladybug",
+        "desc": "",
+        "start": 1797021300000,
+        "end": 1797022800000
+      },
+      {
+        "title": "Los Vecinos Green",
+        "desc": "¡Cricket Green se mudará a la gran ciudad! Junto con su hermana mayor, Tilly, su padre Bill y la salvaje abuela Alice, estos simples campesinos deben aprender a vivir en una metrópolis bulliciosa. La curiosidad y el entusiasmo de Cricket llevan a su familia salvajemente fuera de lugar en viajes épicos y en los corazones de sus nuevos vecinos. ¡Nunca hay un día aburrido para una familia pequeña que puede encontrar grandes aventuras sin importar dónde se encuentren!",
+        "start": 1797022800000,
+        "end": 1797024600000
       }
     ],
     "espn_1": [
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796893200000,
-        "end": 1796896800000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796896800000,
-        "end": 1796900400000
-      },
-      {
-        "title": "SportsCenter",
-        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
-        "start": 1796900400000,
-        "end": 1796904000000
-      },
-      {
-        "title": "Buen día ESPN",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796911200000
-      },
       {
         "title": "ESPN F12",
         "desc": "",
@@ -1135,27 +1129,33 @@
         "desc": "",
         "start": 1796997600000,
         "end": 1797004800000
+      },
+      {
+        "title": "ESPN F90",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797012000000
+      },
+      {
+        "title": "ESPN F3",
+        "desc": "",
+        "start": 1797012000000,
+        "end": 1797017400000
+      },
+      {
+        "title": "SportsCenter",
+        "desc": "SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.",
+        "start": 1797017400000,
+        "end": 1797022800000
+      },
+      {
+        "title": "ESPN F360",
+        "desc": "",
+        "start": 1797022800000,
+        "end": 1797026400000
       }
     ],
     "espn_2": [
-      {
-        "title": "ESPN Compact",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796896800000
-      },
-      {
-        "title": "ESPN Compact",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796900400000
-      },
-      {
-        "title": "Aston Villa vs. Paris Saint-Germain",
-        "desc": "El Aston Villa Football Club de Birmingham se enfrenta al Paris Saint-Germain Football Club.",
-        "start": 1796900400000,
-        "end": 1796907600000
-      },
       {
         "title": "Tenis Next Gen ATP Finals 2026",
         "desc": "",
@@ -1281,27 +1281,33 @@
         "desc": "",
         "start": 1796994000000,
         "end": 1797008400000
+      },
+      {
+        "title": "UEFA Champions League Highlights",
+        "desc": "",
+        "start": 1797008400000,
+        "end": 1797011700000
+      },
+      {
+        "title": "UEFA Champions League Highlights",
+        "desc": "",
+        "start": 1797011700000,
+        "end": 1797015000000
+      },
+      {
+        "title": "UEFA Europa League Highlights",
+        "desc": "",
+        "start": 1797015000000,
+        "end": 1797018600000
+      },
+      {
+        "title": "Elche vs. Sevilla",
+        "desc": "El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.",
+        "start": 1797018600000,
+        "end": 1797026400000
       }
     ],
     "espn_3": [
-      {
-        "title": "Napoli vs. Club Brujas",
-        "desc": "La Società Sportiva Calcio Napoli se enfrenta al Club Brugge Koninklijke Voetbalvereniging de Brujas.",
-        "start": 1796893200000,
-        "end": 1796900400000
-      },
-      {
-        "title": "Lens vs. Bodø/Glimt",
-        "desc": "El Racing Club de Lens se enfrenta al Fotballklubben Bodø/Glimt.",
-        "start": 1796900400000,
-        "end": 1796907600000
-      },
-      {
-        "title": "Borussia Dortmund vs. Inter de Milán",
-        "desc": "El Ballspielverein Borussia 09 Dortmund se enfrenta al Football Club Internazionale Milano.",
-        "start": 1796907600000,
-        "end": 1796914800000
-      },
       {
         "title": "ESPN Compact",
         "desc": "",
@@ -1415,81 +1421,27 @@
         "desc": "",
         "start": 1797001200000,
         "end": 1797004800000
+      },
+      {
+        "title": "Rennes vs. Dinamo Zagreb",
+        "desc": "El Stade Rennais Football Club se enfrenta al Gradanski nogometni klub Dinamo Zagreb.",
+        "start": 1797004800000,
+        "end": 1797012000000
+      },
+      {
+        "title": "Francia vs. Bélgica",
+        "desc": "Enfrentamiento deportivo a nivel internacional donde se miden las selecciones de la República Francesa y el Reino de Bélgica.",
+        "start": 1797012000000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Olympique de Marsella vs. Celta de Vigo",
+        "desc": "El Olympique de Marseille se enfrenta al Real Club Celta de Vigo.",
+        "start": 1797019200000,
+        "end": 1797026400000
       }
     ],
     "el_gourmet": [
-      {
-        "title": "Los favoritos de Sonia Ortiz",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796895000000
-      },
-      {
-        "title": "Productos artesanos México",
-        "desc": "",
-        "start": 1796895000000,
-        "end": 1796896800000
-      },
-      {
-        "title": "La panaderia dulce de J Manuel",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796898600000
-      },
-      {
-        "title": "Los favoritos de Zahie",
-        "desc": "",
-        "start": 1796898600000,
-        "end": 1796900400000
-      },
-      {
-        "title": "Fiestas con sabor mexican",
-        "desc": "",
-        "start": 1796900400000,
-        "end": 1796902200000
-      },
-      {
-        "title": "Fiesta en casa Al aire libre",
-        "desc": "",
-        "start": 1796902200000,
-        "end": 1796904000000
-      },
-      {
-        "title": "Menú para todos los días",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796905800000
-      },
-      {
-        "title": "Amigos con mucho gusto",
-        "desc": "",
-        "start": 1796905800000,
-        "end": 1796907600000
-      },
-      {
-        "title": "Las Mejores Recetas de Zahie",
-        "desc": "",
-        "start": 1796907600000,
-        "end": 1796909400000
-      },
-      {
-        "title": "Estefi Express",
-        "desc": "",
-        "start": 1796909400000,
-        "end": 1796911200000
-      },
-      {
-        "title": "Productos artesanos México",
-        "desc": "",
-        "start": 1796911200000,
-        "end": 1796913000000
-      },
-      {
-        "title": "Fiestas con sabor mexican",
-        "desc": "",
-        "start": 1796913000000,
-        "end": 1796914800000
-      },
       {
         "title": "Hermana Verónica",
         "desc": "",
@@ -1759,39 +1711,75 @@
         "desc": "",
         "start": 1797001200000,
         "end": 1797003000000
+      },
+      {
+        "title": "Pasión por el marisco",
+        "desc": "",
+        "start": 1797003000000,
+        "end": 1797004800000
+      },
+      {
+        "title": "Los favoritos de Benito Taibo",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797006600000
+      },
+      {
+        "title": "Dulces con historia",
+        "desc": "",
+        "start": 1797006600000,
+        "end": 1797008400000
+      },
+      {
+        "title": "Simplemente Pia",
+        "desc": "",
+        "start": 1797008400000,
+        "end": 1797010200000
+      },
+      {
+        "title": "Celebrando juntos con Jamie T",
+        "desc": "",
+        "start": 1797010200000,
+        "end": 1797013800000
+      },
+      {
+        "title": "Al fuego con Sonia",
+        "desc": "",
+        "start": 1797013800000,
+        "end": 1797015600000
+      },
+      {
+        "title": "Todo sobre la carne",
+        "desc": "",
+        "start": 1797015600000,
+        "end": 1797017400000
+      },
+      {
+        "title": "Las Mejores Recetas de Zahie",
+        "desc": "",
+        "start": 1797017400000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Los Petersen en el norte arg",
+        "desc": "",
+        "start": 1797019200000,
+        "end": 1797021000000
+      },
+      {
+        "title": "Maestros del mole",
+        "desc": "",
+        "start": 1797021000000,
+        "end": 1797022800000
+      },
+      {
+        "title": "Pasión por el marisco",
+        "desc": "",
+        "start": 1797022800000,
+        "end": 1797024600000
       }
     ],
     "space": [
-      {
-        "title": "Los renegados",
-        "desc": "",
-        "start": 1796890740000,
-        "end": 1796896440000
-      },
-      {
-        "title": "TNT Buzz",
-        "desc": "",
-        "start": 1796896440000,
-        "end": 1796896560000
-      },
-      {
-        "title": "TNT Buzz",
-        "desc": "",
-        "start": 1796896560000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Blue Beetle",
-        "desc": "Jaime Reyes (Xolo Maridueña), recién graduado de la universidad, regresa a casa lleno de aspiraciones para su futuro, sólo para descubrir que su hogar no es está como lo había dejado. En su búsqueda por encontrar su propósito en el mundo, el destino interviene cuando Jaime se encuentra inesperadamente en posesión de una antigua reliquia de biotecnología alienígena: el Escarabajo. Cuando el escarabajo elige de repente a Jaime como huésped simbiótico, le otorga una increíble armadura capaz de poderes extraordinarios e impredecibles, cambiando para siempre su destino al convertirse en el superhéroe BLUE BEETLE.",
-        "start": 1796896800000,
-        "end": 1796902920000
-      },
-      {
-        "title": "Romeo Debe Morir",
-        "desc": "",
-        "start": 1796902920000,
-        "end": 1796911020000
-      },
       {
         "title": "El Grinch",
         "desc": "",
@@ -1869,39 +1857,21 @@
         "desc": "",
         "start": 1796997420000,
         "end": 1797006780000
+      },
+      {
+        "title": "Karate Kid II",
+        "desc": "",
+        "start": 1797006780000,
+        "end": 1797015780000
+      },
+      {
+        "title": "Karate Kid III: El desafío final",
+        "desc": "",
+        "start": 1797015780000,
+        "end": 1797024720000
       }
     ],
     "star_channel": [
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796890440000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796896800000,
-        "end": 1796899860000
-      },
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796899860000,
-        "end": 1796902980000
-      },
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796902980000,
-        "end": 1796908140000
-      },
-      {
-        "title": "Castle",
-        "desc": "Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.",
-        "start": 1796908140000,
-        "end": 1796911260000
-      },
       {
         "title": "Reefa",
         "desc": "",
@@ -1997,27 +1967,27 @@
         "desc": "",
         "start": 1796993040000,
         "end": 1797003900000
+      },
+      {
+        "title": "El exótico Hotel Marigold",
+        "desc": "",
+        "start": 1797003900000,
+        "end": 1797013020000
+      },
+      {
+        "title": "Animales Corporativos",
+        "desc": "",
+        "start": 1797013020000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Amigos de las Vacaciones",
+        "desc": "En esta comedia cruda y obscena, Marcus (Lil Rel Howery) y Emily (Yvonne Orji) se hacen amigos de los fiesteros salvajes y en busca de emociones, Ron (John Cena) y Kyla (Meredith Hagner) en un resort en México. Al vivir el momento, la pareja normalmente sensata se suelta para disfrutar de una semana de diversiones y desenfreno sin inhibiciones con sus nuevos \"amigos de vacaciones\". Meses después de su paseo por el lado salvaje, Marcus y Emily se horrorizan cuando Ron y Kyla aparecen sin ser invitados en su boda, creando un caos y demostrando que lo que sucede en las vacaciones no necesariamente se queda en las vacaciones.",
+        "start": 1797019200000,
+        "end": 1797026580000
       }
     ],
     "tnt": [
-      {
-        "title": "Fuego con fuego",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796896440000
-      },
-      {
-        "title": "Batman regresa",
-        "desc": "",
-        "start": 1796896440000,
-        "end": 1796904420000
-      },
-      {
-        "title": "El plan perfecto",
-        "desc": "",
-        "start": 1796904420000,
-        "end": 1796912820000
-      },
       {
         "title": "Animales Fantásticos y Dónde Encontrarlos",
         "desc": "En 1926, cuando Newt Scamander (Eddie Redmayne) acaba de completar una excursión global para encontrar y documentar una extraordinaria variedad de criaturas mágicas. Al llegar a Nueva York para hacer una breve parada, podría haber ido y venido sin incidentes… si no fuera por una persona sin poderes mágicos llamado Jacob (Dan Fogler), un caso mágico fuera de lugar, y el escape de algunas de las fantásticas bestias de Newt, que podría significar problemas tanto para los mundos mágicos como para los no magos.",
@@ -2101,33 +2071,27 @@
         "desc": "Armado con una sola palabra – Tenet – y luchando por la supervivencia del mundo entero, el protagonista viaja a través de un mundo crepuscular de espionaje internacional en una misión que se desarrollará en algo más allá del tiempo real. No es un viaje en el tiempo. Inversión.",
         "start": 1796994420000,
         "end": 1797004140000
+      },
+      {
+        "title": "Elvis",
+        "desc": "",
+        "start": 1797004140000,
+        "end": 1797014100000
+      },
+      {
+        "title": "Nace una Estrella",
+        "desc": "",
+        "start": 1797014100000,
+        "end": 1797022980000
+      },
+      {
+        "title": "Black Adam",
+        "desc": "Casi 5000 años después de que los dioses antiguos le confirieran los poderes todopoderosos y lo encarcelaran con la misma rapidez – Black Adam (Dwayne Johnson) es liberado de su tumba terrenal, listo para desatar su forma única de justicia en el mundo moderno.",
+        "start": 1797022980000,
+        "end": 1797031260000
       }
     ],
     "telefe": [
-      {
-        "title": "Disney Junior",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796896800000
-      },
-      {
-        "title": "#Tt",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796897700000
-      },
-      {
-        "title": "Buen Telefe",
-        "desc": "",
-        "start": 1796897700000,
-        "end": 1796906700000
-      },
-      {
-        "title": "A la Barbarossa",
-        "desc": "",
-        "start": 1796906700000,
-        "end": 1796913900000
-      },
       {
         "title": "Ariel en su salsa",
         "desc": "",
@@ -2253,45 +2217,39 @@
         "desc": "",
         "start": 1797000300000,
         "end": 1797003000000
+      },
+      {
+        "title": "Ariel en su salsa",
+        "desc": "",
+        "start": 1797003000000,
+        "end": 1797004800000
+      },
+      {
+        "title": "El noticiero de la gente",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797010200000
+      },
+      {
+        "title": "Cortá Por Lozano",
+        "desc": "",
+        "start": 1797010200000,
+        "end": 1797018300000
+      },
+      {
+        "title": "Bahar, ¿estás lista para despertar?",
+        "desc": "",
+        "start": 1797018300000,
+        "end": 1797020100000
+      },
+      {
+        "title": "Doctor Milagro",
+        "desc": "",
+        "start": 1797020100000,
+        "end": 1797025500000
       }
     ],
     "tv_publica": [
-      {
-        "title": "Fuera del aire",
-        "desc": "",
-        "start": 1796873400000,
-        "end": 1796895900000
-      },
-      {
-        "title": "Aire de campo",
-        "desc": "",
-        "start": 1796895900000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Canal Siete Noticias",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796900400000
-      },
-      {
-        "title": "Aire nacional",
-        "desc": "",
-        "start": 1796900400000,
-        "end": 1796904000000
-      },
-      {
-        "title": "ADN, buena salud",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796907600000
-      },
-      {
-        "title": "Las mañanas con Andino",
-        "desc": "",
-        "start": 1796907600000,
-        "end": 1796914800000
-      },
       {
         "title": "Canal Siete Noticias",
         "desc": "",
@@ -2387,33 +2345,27 @@
         "desc": "",
         "start": 1797001200000,
         "end": 1797006600000
+      },
+      {
+        "title": "Mediodía bien arriba",
+        "desc": "",
+        "start": 1797006600000,
+        "end": 1797012000000
+      },
+      {
+        "title": "Estamos en una",
+        "desc": "",
+        "start": 1797012000000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Iluminadas",
+        "desc": "",
+        "start": 1797019200000,
+        "end": 1797026400000
       }
     ],
     "tyc_sports": [
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796893200000,
-        "end": 1796896800000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796896800000,
-        "end": 1796900400000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796900400000,
-        "end": 1796904000000
-      },
-      {
-        "title": "Sportia",
-        "desc": "",
-        "start": 1796904000000,
-        "end": 1796911200000
-      },
       {
         "title": "Rosario Central vs. Boca Juniors",
         "desc": "El Club Atlético Rosario Central se enfrenta al Club Atlético Boca Juniors.",
@@ -2521,6 +2473,24 @@
         "desc": "",
         "start": 1796997600000,
         "end": 1797004800000
+      },
+      {
+        "title": "Dale al medio",
+        "desc": "",
+        "start": 1797004800000,
+        "end": 1797012000000
+      },
+      {
+        "title": "Líbero",
+        "desc": "",
+        "start": 1797012000000,
+        "end": 1797019200000
+      },
+      {
+        "title": "Sportia",
+        "desc": "",
+        "start": 1797019200000,
+        "end": 1797026400000
       }
     ],
     "tnt_sports_1": [
