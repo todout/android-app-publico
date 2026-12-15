@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+.tracker_cache.json
+channels.json
+scripts/
+flow_audit.log
+watchdog.log
