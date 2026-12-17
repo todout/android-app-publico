@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v2.6/app-plus-2.5.apk",
-  "releaseNotes": "Mejoras de estabilidad, seguridad en la carga de canales y estadísticas básicas para optimizar el funcionamiento.",
-  "updated_at": "2026-12-13"
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v2.7/app-plus-2.6.apk",
+  "releaseNotes": "Nuevo diseño de controles y barra inferior, línea de tiempo mejorada con avance/retroceso rápido, sinopsis y próximo programa en la guía (EPG), acceso rápido a canales (OK → OK) y mejoras generales de estabilidad. Además, se agregaron los canales 46 y 47 como opción 2 de los canales del Pack Fútbol, ambos en buena calidad.",
+  "updated_at": "2026-12-17"
 }
