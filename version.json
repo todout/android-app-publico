@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
+  "versionCode": 20,
   "versionName": "2.8",
-  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v2.8/app-2.8.apk",
-  "releaseNotes": "Mejoras internas de estabilidad, diagnóstico y optimización general del reproductor. Además, se agregaron los canales 46 y 47 como opción 2 de los canales del Pack Fútbol, ambos en buena calidad.",
-  "updated_at": "2026-12-17"
+  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v2.9/app-2.8.apk",
+  "releaseNotes": "Correccion de estabilidad al cambiar de canal rapidamente y mejoras generales del reproductor.",
+  "updated_at": "2026-12-20"
 }
