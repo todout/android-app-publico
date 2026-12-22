@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "2.9",
-  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v3.0/app-2.9.apk",
-  "releaseNotes": "Correccion de pantalla completa y marcador visible en los canales 46/47 y carga de logos faltantes.",
+  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v3.1/app-2.9.apk",
+  "releaseNotes": "Failover automatico de los canales 46/47 con espejos HLS en el feed y watchdog en la Raspberry; pantalla completa y logos corregidos.",
   "updated_at": "2026-12-22"
 }
