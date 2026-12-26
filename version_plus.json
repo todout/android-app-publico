@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "2.8",
-  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v3.1/app-plus-2.8.apk",
-  "releaseNotes": "Failover automatico de los canales 46/47 con espejos HLS en el feed y watchdog en la Raspberry; pantalla completa y logos corregidos.",
-  "updated_at": "2026-12-22"
+  "apkUrl": "https://github.com/todout/android-app-publico/releases/download/v3.2/app-plus-2.8.apk",
+  "releaseNotes": "Zapping rapido sin conexiones extra: debounce, ruedita diferida y arranque mas agil de ExoPlayer. Los 46/47 conservan failover multiespejo.",
+  "updated_at": "2026-12-26"
 }
